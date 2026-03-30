@@ -1,0 +1,36 @@
+{
+  "generated_at_utc": "2026-02-27T01:48:17.422247+00:00",
+  "checked_count": 1,
+  "failed_count": 0,
+  "results": [
+    {
+      "lab_id": "L11",
+      "title": "LoRA and QLoRA Fundamentals",
+      "passed": true,
+      "manifest_valid": true,
+      "checkoff_valid": true,
+      "checkoff_status": "in_progress",
+      "errors": [],
+      "artifacts": [
+        {
+          "path": "labs/results/L11/lora_qlora_fundamentals.md",
+          "kind": "evidence",
+          "exists": true,
+          "non_empty": true
+        },
+        {
+          "path": "labs/results/L11/lora_qlora_metrics.json",
+          "kind": "report",
+          "exists": true,
+          "non_empty": true
+        },
+        {
+          "path": "labs/results/L11/checkoff.json",
+          "kind": "checkoff",
+          "exists": true,
+          "non_empty": true
+        }
+      ]
+    }
+  ]
+}

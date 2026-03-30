@@ -1,0 +1,26 @@
+{
+  "by_agent": {
+    "capstone": {
+      "cases": 5,
+      "success_rate": 0.0,
+      "task_success_rate": 0.0,
+      "tool_precision": 1.0,
+      "tool_recall": 0.0,
+      "avg_latency_ms": 3.896,
+      "avg_cost_usd": 0.0003
+    }
+  },
+  "by_category": {
+    "doc_retrieval": {
+      "capstone": {
+        "cases": 5,
+        "success_rate": 0.0
+      }
+    }
+  },
+  "failure_modes": {
+    "missing_expected_phrase": 5,
+    "missing_required_tool:search_docs": 5
+  },
+  "total_cases": 5
+}

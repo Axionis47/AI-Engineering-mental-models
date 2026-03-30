@@ -1,0 +1,12 @@
+models:
+  - id: ollama-llama3.2
+    type: local
+    provider: ollama
+    model: llama3.2
+    usage: default
+
+  - id: ollama-llava
+    type: local
+    provider: ollama
+    model: llava
+    usage: vision

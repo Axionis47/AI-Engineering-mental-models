@@ -1,0 +1,50 @@
+{
+  "lab_id": "L03",
+  "title": "Tool Use and Failure Handling",
+  "duration_min": 90,
+  "critical": false,
+  "prereqs": [
+    "phase-03-tool-use/README.md",
+    "phase-08-production/01-reliability"
+  ],
+  "commands": [
+    {
+      "name": "naive_execution",
+      "run": "python3 interview-prep/run_module.py phase-03-tool-use/03-error-handling/naive_execution.py",
+      "optional": true,
+      "timeout_s": 240
+    },
+    {
+      "name": "retry_strategies",
+      "run": "python3 interview-prep/run_module.py phase-03-tool-use/03-error-handling/retry_strategies.py",
+      "optional": true,
+      "timeout_s": 240
+    },
+    {
+      "name": "graceful_fallback",
+      "run": "python3 interview-prep/run_module.py phase-03-tool-use/03-error-handling/graceful_fallback.py",
+      "optional": true,
+      "timeout_s": 240
+    },
+    {
+      "name": "failure_drills",
+      "run": "python3 phase-08-production/01-reliability/failure_drills.py --out labs/results/L03/incidents"
+    }
+  ],
+  "required_outputs": [
+    {
+      "path": "labs/results/L03/tool_failure_matrix.md",
+      "kind": "evidence",
+      "description": "Failure matrix with at least 3 failure modes and mitigations."
+    },
+    {
+      "path": "labs/results/L03/checkoff.json",
+      "kind": "checkoff",
+      "description": "Lab checkoff status and notes."
+    }
+  ],
+  "pass_criteria": [
+    "Failure matrix includes at least three failure classes.",
+    "Each failure class includes detection and mitigation."
+  ]
+}

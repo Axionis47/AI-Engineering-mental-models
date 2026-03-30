@@ -1,0 +1,101 @@
+{
+  "candidate": {
+    "n": 300,
+    "successes": 80,
+    "bootstrap": {
+      "mean": 0.266667,
+      "low": 0.22,
+      "high": 0.316667
+    },
+    "wilson": {
+      "p": 0.266667,
+      "low": 0.219806,
+      "high": 0.319427
+    }
+  },
+  "candidate_by_agent": {
+    "mock": {
+      "n": 300,
+      "successes": 80,
+      "bootstrap": {
+        "mean": 0.266667,
+        "low": 0.22,
+        "high": 0.316667
+      },
+      "wilson": {
+        "p": 0.266667,
+        "low": 0.219806,
+        "high": 0.319427
+      }
+    }
+  },
+  "config": {
+    "confidence_level": 0.95,
+    "results": "/Users/sid47/AI_Engineering/agentic-ai-fundamentals/phase-07-agentic-evals/results/interview/results_mock.jsonl",
+    "baseline_results": "/Users/sid47/AI_Engineering/agentic-ai-fundamentals/phase-07-agentic-evals/results/sample_runs/results.jsonl"
+  },
+  "baseline": {
+    "n": 12,
+    "successes": 8,
+    "bootstrap": {
+      "mean": 0.666667,
+      "low": 0.416667,
+      "high": 0.916667
+    },
+    "wilson": {
+      "p": 0.666667,
+      "low": 0.390622,
+      "high": 0.86188
+    }
+  },
+  "baseline_by_agent": {
+    "naive": {
+      "n": 6,
+      "successes": 2,
+      "bootstrap": {
+        "mean": 0.333333,
+        "low": 0.0,
+        "high": 0.666667
+      },
+      "wilson": {
+        "p": 0.333333,
+        "low": 0.096771,
+        "high": 0.700007
+      }
+    },
+    "tool": {
+      "n": 6,
+      "successes": 6,
+      "bootstrap": {
+        "mean": 1.0,
+        "low": 1.0,
+        "high": 1.0
+      },
+      "wilson": {
+        "p": 1.0,
+        "low": 0.609666,
+        "high": 1.0
+      }
+    }
+  },
+  "comparison_vs_baseline": {
+    "candidate_success": 0.266667,
+    "baseline_success": 0.666667,
+    "delta": -0.4,
+    "two_proportion_test": {
+      "z": -3.019418,
+      "p_value": 0.002533
+    },
+    "cohen_h": -0.825355
+  },
+  "category_effect_sizes": {
+    "tool_selection": {
+      "candidate_n": 60,
+      "baseline_n": 4,
+      "candidate_success": 0.333333,
+      "baseline_success": 0.5,
+      "delta": -0.166667,
+      "cohen_h": -0.339837
+    }
+  }
+}

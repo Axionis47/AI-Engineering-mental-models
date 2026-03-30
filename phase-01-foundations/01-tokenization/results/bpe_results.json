@@ -1,0 +1,294 @@
+{
+  "tokenizer": "bpe",
+  "vocab_size": 305,
+  "num_merges": 270,
+  "test_results": [
+    {
+      "text": "Hello",
+      "char_count": 5,
+      "bpe_count": 1,
+      "bpe_tokens": [
+        "Hello</w>"
+      ]
+    },
+    {
+      "text": "Hello World",
+      "char_count": 11,
+      "bpe_count": 7,
+      "bpe_tokens": [
+        "Hello</w>",
+        "W",
+        "o",
+        "r",
+        "l",
+        "d",
+        "</w>"
+      ]
+    },
+    {
+      "text": "The quick brown fox jumps over the lazy dog.",
+      "char_count": 44,
+      "bpe_count": 9,
+      "bpe_tokens": [
+        "The</w>",
+        "quick</w>",
+        "brown</w>",
+        "fox</w>",
+        "jumps</w>",
+        "over</w>",
+        "the</w>",
+        "lazy</w>",
+        "dog.</w>"
+      ]
+    },
+    {
+      "text": "AI is transforming the world.",
+      "char_count": 29,
+      "bpe_count": 7,
+      "bpe_tokens": [
+        "A",
+        "I",
+        "</w>",
+        "is</w>",
+        "transforming</w>",
+        "the</w>",
+        "world.</w>"
+      ]
+    },
+    {
+      "text": "antidisestablishmentarianism",
+      "char_count": 28,
+      "bpe_count": 23,
+      "bpe_tokens": [
+        "an",
+        "ti",
+        "d",
+        "i",
+        "se",
+        "s",
+        "t",
+        "a",
+        "b",
+        "l",
+        "i",
+        "s",
+        "h",
+        "m",
+        "en",
+        "t",
+        "ar",
+        "i",
+        "an",
+        "i",
+        "s",
+        "m",
+        "</w>"
+      ]
+    },
+    {
+      "text": "12345",
+      "char_count": 5,
+      "bpe_count": 6,
+      "bpe_tokens": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "</w>"
+      ]
+    },
+    {
+      "text": "Hello! How are you?",
+      "char_count": 19,
+      "bpe_count": 14,
+      "bpe_tokens": [
+        "Hello",
+        "!",
+        "</w>",
+        "H",
+        "o",
+        "w",
+        "</w>",
+        "ar",
+        "e</w>",
+        "y",
+        "o",
+        "u",
+        "?",
+        "</w>"
+      ]
+    },
+    {
+      "text": "The transformer architecture",
+      "char_count": 28,
+      "bpe_count": 3,
+      "bpe_tokens": [
+        "The</w>",
+        "transformer</w>",
+        "architecture</w>"
+      ]
+    },
+    {
+      "text": "xyzzy plugh",
+      "char_count": 11,
+      "bpe_count": 12,
+      "bpe_tokens": [
+        "x",
+        "y",
+        "z",
+        "z",
+        "y",
+        "</w>",
+        "p",
+        "l",
+        "u",
+        "g",
+        "h",
+        "</w>"
+      ]
+    }
+  ],
+  "sample_merges": [
+    {
+      "pair": [
+        "s",
+        "</w>"
+      ],
+      "merged": "s</w>"
+    },
+    {
+      "pair": [
+        "i",
+        "n"
+      ],
+      "merged": "in"
+    },
+    {
+      "pair": [
+        "e",
+        "</w>"
+      ],
+      "merged": "e</w>"
+    },
+    {
+      "pair": [
+        ".",
+        "</w>"
+      ],
+      "merged": ".</w>"
+    },
+    {
+      "pair": [
+        "a",
+        "n"
+      ],
+      "merged": "an"
+    },
+    {
+      "pair": [
+        "o",
+        "n"
+      ],
+      "merged": "on"
+    },
+    {
+      "pair": [
+        "e",
+        "l"
+      ],
+      "merged": "el"
+    },
+    {
+      "pair": [
+        "h",
+        "e</w>"
+      ],
+      "merged": "he</w>"
+    },
+    {
+      "pair": [
+        "in",
+        "g"
+      ],
+      "merged": "ing"
+    },
+    {
+      "pair": [
+        "e",
+        "r"
+      ],
+      "merged": "er"
+    },
+    {
+      "pair": [
+        "a",
+        "r"
+      ],
+      "merged": "ar"
+    },
+    {
+      "pair": [
+        "t",
+        "i"
+      ],
+      "merged": "ti"
+    },
+    {
+      "pair": [
+        "r",
+        "o"
+      ],
+      "merged": "ro"
+    },
+    {
+      "pair": [
+        "f",
+        "o"
+      ],
+      "merged": "fo"
+    },
+    {
+      "pair": [
+        "t",
+        "e"
+      ],
+      "merged": "te"
+    },
+    {
+      "pair": [
+        "a",
+        "l"
+      ],
+      "merged": "al"
+    },
+    {
+      "pair": [
+        "on",
+        "</w>"
+      ],
+      "merged": "on</w>"
+    },
+    {
+      "pair": [
+        "t",
+        "</w>"
+      ],
+      "merged": "t</w>"
+    },
+    {
+      "pair": [
+        "u",
+        "r"
+      ],
+      "merged": "ur"
+    },
+    {
+      "pair": [
+        "r",
+        "e"
+      ],
+      "merged": "re"
+    }
+  ]
+}

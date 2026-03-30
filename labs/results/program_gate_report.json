@@ -1,0 +1,136 @@
+{
+  "generated_at_utc": "2026-02-27T01:48:43.862578+00:00",
+  "critical_labs": [
+    "L01",
+    "L05",
+    "L07",
+    "L08",
+    "L10",
+    "L11"
+  ],
+  "labs_passed": [],
+  "labs_failed": [
+    {
+      "lab_id": "L01",
+      "status": "in_progress",
+      "reason": ""
+    },
+    {
+      "lab_id": "L02",
+      "status": "missing",
+      "reason": "missing checkoff: /Users/sid47/AI_Engineering/agentic-ai-fundamentals/labs/results/L02/checkoff.json"
+    },
+    {
+      "lab_id": "L03",
+      "status": "missing",
+      "reason": "missing checkoff: /Users/sid47/AI_Engineering/agentic-ai-fundamentals/labs/results/L03/checkoff.json"
+    },
+    {
+      "lab_id": "L04",
+      "status": "missing",
+      "reason": "missing checkoff: /Users/sid47/AI_Engineering/agentic-ai-fundamentals/labs/results/L04/checkoff.json"
+    },
+    {
+      "lab_id": "L05",
+      "status": "missing",
+      "reason": "missing checkoff: /Users/sid47/AI_Engineering/agentic-ai-fundamentals/labs/results/L05/checkoff.json"
+    },
+    {
+      "lab_id": "L06",
+      "status": "missing",
+      "reason": "missing checkoff: /Users/sid47/AI_Engineering/agentic-ai-fundamentals/labs/results/L06/checkoff.json"
+    },
+    {
+      "lab_id": "L07",
+      "status": "in_progress",
+      "reason": ""
+    },
+    {
+      "lab_id": "L08",
+      "status": "missing",
+      "reason": "missing checkoff: /Users/sid47/AI_Engineering/agentic-ai-fundamentals/labs/results/L08/checkoff.json"
+    },
+    {
+      "lab_id": "L09",
+      "status": "missing",
+      "reason": "missing checkoff: /Users/sid47/AI_Engineering/agentic-ai-fundamentals/labs/results/L09/checkoff.json"
+    },
+    {
+      "lab_id": "L10",
+      "status": "missing",
+      "reason": "missing checkoff: /Users/sid47/AI_Engineering/agentic-ai-fundamentals/labs/results/L10/checkoff.json"
+    },
+    {
+      "lab_id": "L11",
+      "status": "in_progress",
+      "reason": ""
+    }
+  ],
+  "gates_status": {
+    "readiness": {
+      "status": "PASS",
+      "green": "true",
+      "reason": "",
+      "report": "/Users/sid47/AI_Engineering/agentic-ai-fundamentals/labs/results/readiness_report.json"
+    },
+    "readiness_green": true
+  },
+  "overall_status": "FAIL",
+  "lab_statuses": [
+    {
+      "lab_id": "L01",
+      "status": "in_progress",
+      "reason": ""
+    },
+    {
+      "lab_id": "L02",
+      "status": "missing",
+      "reason": "missing checkoff: /Users/sid47/AI_Engineering/agentic-ai-fundamentals/labs/results/L02/checkoff.json"
+    },
+    {
+      "lab_id": "L03",
+      "status": "missing",
+      "reason": "missing checkoff: /Users/sid47/AI_Engineering/agentic-ai-fundamentals/labs/results/L03/checkoff.json"
+    },
+    {
+      "lab_id": "L04",
+      "status": "missing",
+      "reason": "missing checkoff: /Users/sid47/AI_Engineering/agentic-ai-fundamentals/labs/results/L04/checkoff.json"
+    },
+    {
+      "lab_id": "L05",
+      "status": "missing",
+      "reason": "missing checkoff: /Users/sid47/AI_Engineering/agentic-ai-fundamentals/labs/results/L05/checkoff.json"
+    },
+    {
+      "lab_id": "L06",
+      "status": "missing",
+      "reason": "missing checkoff: /Users/sid47/AI_Engineering/agentic-ai-fundamentals/labs/results/L06/checkoff.json"
+    },
+    {
+      "lab_id": "L07",
+      "status": "in_progress",
+      "reason": ""
+    },
+    {
+      "lab_id": "L08",
+      "status": "missing",
+      "reason": "missing checkoff: /Users/sid47/AI_Engineering/agentic-ai-fundamentals/labs/results/L08/checkoff.json"
+    },
+    {
+      "lab_id": "L09",
+      "status": "missing",
+      "reason": "missing checkoff: /Users/sid47/AI_Engineering/agentic-ai-fundamentals/labs/results/L09/checkoff.json"
+    },
+    {
+      "lab_id": "L10",
+      "status": "missing",
+      "reason": "missing checkoff: /Users/sid47/AI_Engineering/agentic-ai-fundamentals/labs/results/L10/checkoff.json"
+    },
+    {
+      "lab_id": "L11",
+      "status": "in_progress",
+      "reason": ""
+    }
+  ]
+}

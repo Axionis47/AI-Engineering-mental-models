@@ -1,0 +1,25 @@
+{
+  "model": "all-MiniLM-L6-v2",
+  "embedding_dim": 384,
+  "num_documents": 12,
+  "sample_queries": [
+    "How do I learn Python?",
+    "Tell me about pets",
+    "Where should I eat dinner?",
+    "I want to go on a trip"
+  ],
+  "documents": [
+    "Python is a great programming language for beginners",
+    "Learning to code opens many career opportunities",
+    "Software developers use various programming languages",
+    "My dog loves to play fetch in the park",
+    "Cats are independent but affectionate pets",
+    "Taking care of a puppy requires patience and time",
+    "The restaurant serves delicious Italian food",
+    "Cooking at home is healthier than eating out",
+    "I love trying new recipes on weekends",
+    "Planning a vacation to Europe next summer",
+    "The flight to Paris takes about 8 hours",
+    "Hotels near tourist attractions are expensive"
+  ]
+}

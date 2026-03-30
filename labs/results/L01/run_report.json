@@ -1,0 +1,42 @@
+{
+  "lab_id": "L01",
+  "title": "First Principles Mental Model",
+  "generated_at_utc": "2026-02-24T00:18:12.733622+00:00",
+  "hard_failure_count": 0,
+  "steps": [
+    {
+      "name": "naive_tokenizer",
+      "command": "python3 interview-prep/run_module.py phase-01-foundations/01-tokenization/naive_tokenizer.py",
+      "cwd": "/Users/sid47/AI_Engineering/agentic-ai-fundamentals",
+      "optional": false,
+      "returncode": 0,
+      "duration_s": 0.055,
+      "passed": true,
+      "stdout_tail": "  Ratio: 10.3x more tokens than words\n\n  With a 4096 token context window:\n    - Character-level: ~398 words\n    - Word-level: ~4096 words\n  Character tokenization wastes 80%+ of your context window!\n\nPROBLEM 4: The 'Count Letters' Problem\n----------------------------------------\nQuestion: How many 'r's are in 'strawberry'?\nTokens seen by model: ['s', 't', 'r', 'a', 'w', 'b', 'e', 'r', 'r', 'y']\n\n  The model doesn't 'see' letters - it sees tokens!\n  With subword tokenization, 'strawberry' might be ['straw', 'berry']\n  The model never sees individual letters to count them.\n\n============================================================\nCONCLUSION: Character-level tokenization is inefficient and\nloses semantic information. We need something smarter.\n\u2192 Next: Run bpe_tokenizer.py to see the solution\n============================================================\n\nResults saved to results/naive_results.json\n[run_module] cwd=/Users/sid47/AI_Engineering/agentic-ai-fundamentals/phase-01-foundations/01-tokenization\n[run_module] cmd=/usr/local/bin/python3 naive_tokenizer.py",
+      "stderr_tail": ""
+    },
+    {
+      "name": "bpe_tokenizer",
+      "command": "python3 interview-prep/run_module.py phase-01-foundations/01-tokenization/bpe_tokenizer.py",
+      "cwd": "/Users/sid47/AI_Engineering/agentic-ai-fundamentals",
+      "optional": false,
+      "returncode": 0,
+      "duration_s": 0.269,
+      "passed": true,
+      "stdout_tail": "\n1. EFFICIENCY: Same information in fewer tokens = longer context\n\n2. ROBUSTNESS: Novel words decompose into known subwords\n   - \"COVID-19\" \u2192 [\"CO\", \"VID\", \"-\", \"19\", \"</w>\"]\n   - Model can reason about new terms\n\n3. CROSS-LINGUAL: BPE works across languages\n   - Shared subwords enable transfer learning\n\n4. WHY MODELS 'CAN'T COUNT LETTERS':\n   - \"strawberry\" \u2192 [\"straw\", \"berry\", \"</w>\"]\n   - The model never sees individual letters!\n   - This isn't a bug - it's a tradeoff for efficiency\n\n5. CONTEXT WINDOW:\n   - 4096 tokens with BPE \u2248 3000-4000 words\n   - 4096 tokens with characters \u2248 800 words\n   - BPE gives you 4x more context!\n\n\nResults saved to results/bpe_results.json\n\u2192 Next: Check results/comparison.md for the full analysis\n[run_module] cwd=/Users/sid47/AI_Engineering/agentic-ai-fundamentals/phase-01-foundations/01-tokenization\n[run_module] cmd=/usr/local/bin/python3 bpe_tokenizer.py",
+      "stderr_tail": ""
+    },
+    {
+      "name": "minimal_transformer",
+      "command": "python3 interview-prep/run_module.py phase-01-foundations/03-transformer-block/minimal_transformer.py",
+      "cwd": "/Users/sid47/AI_Engineering/agentic-ai-fundamentals",
+      "optional": true,
+      "returncode": 0,
+      "duration_s": 0.111,
+      "passed": true,
+      "stdout_tail": "  Input shape: (60,)\n  Output shape: (60, 17)\n  Attention shapes: [(2, 60, 60), (2, 60, 60)]\n\nNEXT TOKEN PREDICTIONS (before training)\n----------------------------------------\n  After 'h': predicted='o', actual='e', confidence=0.067\n  After 'he': predicted='i', actual='l', confidence=0.066\n  After 'hel': predicted='m', actual='l', confidence=0.067\n  After 'hell': predicted='t', actual='o', confidence=0.074\n  After 'hello': predicted='h', actual=' ', confidence=0.074\n\n(Predictions are random before training!)\n\nTEXT GENERATION (before training)\n----------------------------------------\n  Prompt: 'hello'\n  Generated: 'hello opiomnnodeiirhaedpl'\n\n(Output is gibberish - model hasn't learned anything yet!)\n\u2192 Run train_shakespeare.py to train the model on real text\n\nResults saved to results/model_info.json\n[run_module] cwd=/Users/sid47/AI_Engineering/agentic-ai-fundamentals/phase-01-foundations/03-transformer-block\n[run_module] cmd=/usr/local/bin/python3 minimal_transformer.py",
+      "stderr_tail": "/Users/sid47/AI_Engineering/agentic-ai-fundamentals/phase-01-foundations/03-transformer-block/minimal_transformer.py:96: RuntimeWarning: divide by zero encountered in matmul\n  scores = np.matmul(Q, K.transpose(0, 2, 1)) / np.sqrt(self.d_k)\n/Users/sid47/AI_Engineering/agentic-ai-fundamentals/phase-01-foundations/03-transformer-block/minimal_transformer.py:96: RuntimeWarning: overflow encountered in matmul\n  scores = np.matmul(Q, K.transpose(0, 2, 1)) / np.sqrt(self.d_k)\n/Users/sid47/AI_Engineering/agentic-ai-fundamentals/phase-01-foundations/03-transformer-block/minimal_transformer.py:96: RuntimeWarning: invalid value encountered in matmul\n  scores = np.matmul(Q, K.transpose(0, 2, 1)) / np.sqrt(self.d_k)\n/Users/sid47/AI_Engineering/agentic-ai-fundamentals/phase-01-foundations/03-transformer-block/minimal_transformer.py:106: RuntimeWarning: divide by zero encountered in matmul\n  out = np.matmul(attention, V)  # (n_heads, seq_len, d_k)\n/Users/sid47/AI_Engineering/agentic-ai-fundamentals/phase-01-foundations/03-transformer-block/minimal_transformer.py:106: RuntimeWarning: overflow encountered in matmul\n  out = np.matmul(attention, V)  # (n_heads, seq_len, d_k)\n/Users/sid47/AI_Engineering/agentic-ai-fundamentals/phase-01-foundations/03-transformer-block/minimal_transformer.py:106: RuntimeWarning: invalid value encountered in matmul\n  out = np.matmul(attention, V)  # (n_heads, seq_len, d_k)"
+    }
+  ],
+  "checkoff_path": "/Users/sid47/AI_Engineering/agentic-ai-fundamentals/labs/results/L01/checkoff.json"
+}

@@ -1,0 +1,76 @@
+{
+  "knowledge_base_size": 10,
+  "questions_answered": 5,
+  "results": [
+    {
+      "question": "How much does the WidgetPro 3000 cost?",
+      "answer": "Based on the context provided, the WidgetPro 3000 is priced at:\n\n- Basic version: $499\n- Enterprise version: $999",
+      "sources": [
+        {
+          "text": "AcmeCorp's flagship product is the WidgetPro 3000, launched in 2023. It features AI-powered automati...",
+          "score": 0.7517148181130399
+        },
+        {
+          "text": "WidgetPro 3000 technical specifications: Supports up to 10,000 concurrent users, 99.9% uptime SLA, d...",
+          "score": 0.6319059070339073
+        }
+      ]
+    },
+    {
+      "question": "What's the refund policy?",
+      "answer": "Based on the context provided, AcmeCorp's refund policy includes:\n\n- A 30-day money-back guarantee on all products\n- Refund requests must be submitted through the customer portal\n- Processing takes 5-7 business days",
+      "sources": [
+        {
+          "text": "AcmeCorp offers a 30-day money-back guarantee on all products. Refund requests must be submitted thr...",
+          "score": 0.4745477658200042
+        },
+        {
+          "text": "Annual subscriptions receive a 20% discount compared to monthly billing. Educational and nonprofit o...",
+          "score": 0.22837288191504193
+        }
+      ]
+    },
+    {
+      "question": "How do I contact support?",
+      "answer": "Based on the context provided, you can contact AcmeCorp support in two ways:\n\n1. **Email**: support@acmecorp.example\n2. **Chat**: Use the chat feature on the website\n\nThe support hours are:\n- **Standard plans**: Monday-Friday, 9am-6pm EST\n- **Enterprise plans**: 24/7 support",
+      "sources": [
+        {
+          "text": "AcmeCorp's support hours are Monday-Friday 9am-6pm EST for standard plans, and 24/7 for enterprise p...",
+          "score": 0.3423867395486698
+        },
+        {
+          "text": "To reset your WidgetPro 3000 password: Click 'Forgot Password' on the login page, enter your email, ...",
+          "score": 0.2938287403900896
+        }
+      ]
+    },
+    {
+      "question": "What integrations are supported?",
+      "answer": "Based on the context provided, the WidgetPro 3000 supports integration with the following popular tools:\n\n- Slack\n- Salesforce\n- Jira",
+      "sources": [
+        {
+          "text": "The WidgetPro 3000 supports integration with popular tools including Slack, Salesforce, and Jira. Se...",
+          "score": 0.2515601192590723
+        },
+        {
+          "text": "WidgetPro 3000 technical specifications: Supports up to 10,000 concurrent users, 99.9% uptime SLA, d...",
+          "score": 0.22970643409858083
+        }
+      ]
+    },
+    {
+      "question": "How do I reset my password?",
+      "answer": "To reset your WidgetPro 3000 password:\n\n1. Click 'Forgot Password' on the login page\n2. Enter your email address\n3. Follow the link sent to your email within 5 minutes\n\nIf you don't receive the email, check your spam folder or contact support for assistance.",
+      "sources": [
+        {
+          "text": "To reset your WidgetPro 3000 password: Click 'Forgot Password' on the login page, enter your email, ...",
+          "score": 0.5565462720226987
+        },
+        {
+          "text": "Common WidgetPro 3000 issues: If the dashboard is slow, try clearing browser cache. For sync errors,...",
+          "score": 0.11548962271891113
+        }
+      ]
+    }
+  ]
+}

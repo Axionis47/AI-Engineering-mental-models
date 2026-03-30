@@ -1,0 +1,74 @@
+[
+  {
+    "category": "Simple Math",
+    "question": "What is 15% of 80?",
+    "correct_answer": 12,
+    "difficulty": "easy",
+    "response": "12",
+    "time": 1.180161952972412,
+    "evaluation": {
+      "likely_correct": true,
+      "expected": 12
+    }
+  },
+  {
+    "category": "Multi-step Math",
+    "question": "A store has a 20% off sale. If an item originally costs $85 and you have a $10 coupon that applies after the discount, how much do you pay?",
+    "correct_answer": 58,
+    "difficulty": "medium",
+    "response": "$58\n\nHere's the calculation:\n- Original price: $85\n- 20% off: $85 \u00d7 0.20 = $17 discount\n- Price after sale: $85 - $17 = $68\n- Apply $10 coupon: $68 - $10 = $58",
+    "time": 2.7489280700683594,
+    "evaluation": {
+      "likely_correct": true,
+      "expected": 58
+    }
+  },
+  {
+    "category": "Logic Puzzle",
+    "question": "If all roses are flowers, and some flowers fade quickly, can we conclude that some roses fade quickly?",
+    "correct_answer": "No - we cannot conclude this. While all roses are flowers, the flowers that fade quickly might not include any roses.",
+    "difficulty": "medium",
+    "response": "No, we cannot conclude that some roses fade quickly.\n\nThe premises don't establish any direct connection between roses and the flowers that fade quickly. The roses could be among the flowers that don't fade quickly.",
+    "time": 2.0995638370513916,
+    "evaluation": {
+      "likely_correct": false,
+      "expected": "No - we cannot conclude this. While all roses are flowers, the flowers that fade quickly might not include any roses."
+    }
+  },
+  {
+    "category": "Word Problem",
+    "question": "A farmer has 17 sheep. All but 9 run away. How many sheep does the farmer have left?",
+    "correct_answer": 9,
+    "difficulty": "tricky",
+    "response": "9 sheep.\n\nIf all but 9 run away, that means 9 sheep remain.",
+    "time": 1.5820937156677246,
+    "evaluation": {
+      "likely_correct": true,
+      "expected": 9
+    }
+  },
+  {
+    "category": "Sequential Reasoning",
+    "question": "In a race, you overtake the person in 2nd place. What position are you now in?",
+    "correct_answer": "2nd place",
+    "difficulty": "tricky",
+    "response": "2nd place.\n\nWhen you overtake the person in 2nd place, you take their position and they move to 3rd place.",
+    "time": 1.7270851135253906,
+    "evaluation": {
+      "likely_correct": true,
+      "expected": "2nd place"
+    }
+  },
+  {
+    "category": "Complex Calculation",
+    "question": "A train leaves Station A at 9:00 AM traveling at 60 mph. Another train leaves Station B (which is 180 miles from A) at 10:00 AM traveling toward A at 40 mph. At what time do they meet?",
+    "correct_answer": "11:12 AM",
+    "difficulty": "hard",
+    "response": "The trains meet at 10:48 AM.\n\nHere's the calculation:\n- At 10:00 AM, the first train has traveled 60 miles (1 hour \u00d7 60 mph)\n- Distance remaining between trains: 180 - 60 = 120 miles\n- Combined speed: 60 + 40 = 100 mph\n- Time to meet: 120 miles \u00f7 100 mph = 1.2 hours = 1 hour 12 minutes\n- Meeting time: 10:00 AM + 1:12 = 10:48 AM",
+    "time": 3.3564329147338867,
+    "evaluation": {
+      "likely_correct": false,
+      "expected": "11:12 AM"
+    }
+  }
+]

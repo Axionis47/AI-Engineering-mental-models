@@ -1,0 +1,47 @@
+{
+  "lora_key_facts": {
+    "typical_rank": "4-32",
+    "typical_alpha": "16-32",
+    "parameter_reduction": "99%+",
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj"
+    ],
+    "inference_overhead": "zero (weights merge)",
+    "adapter_size_7b_r8": "~20 MB vs ~14 GB full model"
+  },
+  "rank_comparison_64d": {
+    "r=1": {
+      "trainable_params": 128,
+      "full_params": 4096,
+      "compression_ratio": "32x"
+    },
+    "r=2": {
+      "trainable_params": 256,
+      "full_params": 4096,
+      "compression_ratio": "16x"
+    },
+    "r=4": {
+      "trainable_params": 512,
+      "full_params": 4096,
+      "compression_ratio": "8x"
+    },
+    "r=8": {
+      "trainable_params": 1024,
+      "full_params": 4096,
+      "compression_ratio": "4x"
+    },
+    "r=16": {
+      "trainable_params": 2048,
+      "full_params": 4096,
+      "compression_ratio": "2x"
+    },
+    "r=32": {
+      "trainable_params": 4096,
+      "full_params": 4096,
+      "compression_ratio": "1x"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "lab_id": "L07",
+  "title": "Agentic Evaluation Lab",
+  "generated_at_utc": "2026-02-24T00:20:02.914309+00:00",
+  "hard_failure_count": 0,
+  "steps": [
+    {
+      "name": "generate_sample_results",
+      "command": "python3 phase-07-agentic-evals/scripts/generate_sample_results.py",
+      "cwd": "/Users/sid47/AI_Engineering/agentic-ai-fundamentals",
+      "optional": false,
+      "returncode": 0,
+      "duration_s": 0.046,
+      "passed": true,
+      "stdout_tail": "Wrote /Users/sid47/AI_Engineering/agentic-ai-fundamentals/phase-07-agentic-evals/results/sample_runs/results.jsonl\nWrote /Users/sid47/AI_Engineering/agentic-ai-fundamentals/phase-07-agentic-evals/results/sample_runs/summary.json",
+      "stderr_tail": ""
+    },
+    {
+      "name": "run_mock_eval_harness",
+      "command": "python3 phase-07-agentic-evals/04-harness/runner.py --agent mock --evals phase-07-agentic-evals/04-harness/evals.json --out labs/results/L07/eval_runner_results.jsonl --summary labs/results/L07/eval_runner_summary.json",
+      "cwd": "/Users/sid47/AI_Engineering/agentic-ai-fundamentals",
+      "optional": false,
+      "returncode": 0,
+      "duration_s": 0.046,
+      "passed": true,
+      "stdout_tail": "Wrote 6 results to labs/results/L07/eval_runner_results.jsonl\nWrote summary to labs/results/L07/eval_runner_summary.json",
+      "stderr_tail": ""
+    },
+    {
+      "name": "stats_report",
+      "command": "python3 phase-07-agentic-evals/scripts/stats_report.py --results phase-07-agentic-evals/results/sample_runs/results.jsonl --out labs/results/L07/eval_report.json",
+      "cwd": "/Users/sid47/AI_Engineering/agentic-ai-fundamentals",
+      "optional": false,
+      "returncode": 0,
+      "duration_s": 0.033,
+      "passed": true,
+      "stdout_tail": "wrote labs/results/L07/eval_report.json",
+      "stderr_tail": ""
+    }
+  ],
+  "checkoff_path": "/Users/sid47/AI_Engineering/agentic-ai-fundamentals/labs/results/L07/checkoff.json"
+}

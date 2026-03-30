@@ -1,0 +1,45 @@
+{
+  "lab_id": "L04",
+  "title": "Planning and Framework Mapping",
+  "duration_min": 90,
+  "critical": false,
+  "prereqs": [
+    "phase-04-planning-reasoning/README.md"
+  ],
+  "commands": [
+    {
+      "name": "plan_and_execute",
+      "run": "python3 interview-prep/run_module.py phase-04-planning-reasoning/02-planning/plan_and_execute.py",
+      "optional": true,
+      "timeout_s": 240
+    },
+    {
+      "name": "langchain_basics",
+      "run": "python3 interview-prep/run_module.py phase-04-planning-reasoning/04-frameworks/langchain_basics.py",
+      "optional": true,
+      "timeout_s": 240
+    },
+    {
+      "name": "langgraph_intro",
+      "run": "python3 interview-prep/run_module.py phase-04-planning-reasoning/04-frameworks/langgraph_intro.py",
+      "optional": true,
+      "timeout_s": 240
+    }
+  ],
+  "required_outputs": [
+    {
+      "path": "labs/results/L04/raw_loop_vs_framework.md",
+      "kind": "evidence",
+      "description": "Map loop primitives to framework abstractions."
+    },
+    {
+      "path": "labs/results/L04/checkoff.json",
+      "kind": "checkoff",
+      "description": "Lab checkoff status and notes."
+    }
+  ],
+  "pass_criteria": [
+    "Artifact maps Observe/Decide/Act/Reflect/Evaluate to framework components.",
+    "Artifact states one clear framework adoption tradeoff."
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "lab_id": "L01",
+  "title": "First Principles Mental Model",
+  "duration_min": 90,
+  "critical": true,
+  "prereqs": [
+    "python3 -m venv .venv",
+    "pip install -r requirements.txt"
+  ],
+  "commands": [
+    {
+      "name": "naive_tokenizer",
+      "run": "python3 interview-prep/run_module.py phase-01-foundations/01-tokenization/naive_tokenizer.py"
+    },
+    {
+      "name": "bpe_tokenizer",
+      "run": "python3 interview-prep/run_module.py phase-01-foundations/01-tokenization/bpe_tokenizer.py"
+    },
+    {
+      "name": "minimal_transformer",
+      "run": "python3 interview-prep/run_module.py phase-01-foundations/03-transformer-block/minimal_transformer.py",
+      "optional": true,
+      "timeout_s": 240
+    },
+    {
+      "name": "full_finetune_cost_primer",
+      "run": "python3 interview-prep/run_module.py phase-11-fine-tuning/03-lora-explained/full_finetune_cost.py",
+      "optional": true,
+      "timeout_s": 240
+    }
+  ],
+  "required_outputs": [
+    {
+      "path": "labs/results/L01/first_principles_onepager.md",
+      "kind": "evidence",
+      "description": "Explain the agent loop and one failure example."
+    },
+    {
+      "path": "labs/results/L01/checkoff.json",
+      "kind": "checkoff",
+      "description": "Lab checkoff status and notes."
+    }
+  ],
+  "pass_criteria": [
+    "Onepager explains Observe/Decide/Act/Reflect/Evaluate clearly.",
+    "Onepager includes one failure mode and a mitigation path.",
+    "Onepager references Prompt -> RAG -> LoRA -> QLoRA in the complexity ladder.",
+    "Onepager states why full fine-tuning is usually not the first choice."
+  ]
+}

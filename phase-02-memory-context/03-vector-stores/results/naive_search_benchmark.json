@@ -1,0 +1,36 @@
+{
+  "dimension": 384,
+  "benchmarks": [
+    {
+      "num_documents": 100,
+      "add_time_ms": 0.0209808349609375,
+      "search_time_ms": 0.29261112213134766,
+      "searches_per_second": 3417.5050924794264
+    },
+    {
+      "num_documents": 500,
+      "add_time_ms": 0.1010894775390625,
+      "search_time_ms": 1.4979314804077148,
+      "searches_per_second": 667.5872782430707
+    },
+    {
+      "num_documents": 1000,
+      "add_time_ms": 0.13899803161621094,
+      "search_time_ms": 2.121119499206543,
+      "searches_per_second": 471.44915709561604
+    },
+    {
+      "num_documents": 5000,
+      "add_time_ms": 0.6268024444580078,
+      "search_time_ms": 11.068401336669922,
+      "searches_per_second": 90.34728409124199
+    },
+    {
+      "num_documents": 10000,
+      "add_time_ms": 1.4777183532714844,
+      "search_time_ms": 22.37522840499878,
+      "searches_per_second": 44.69228120936603
+    }
+  ],
+  "conclusion": "O(n) complexity makes naive search impractical at scale"
+}

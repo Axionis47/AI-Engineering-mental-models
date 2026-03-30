@@ -1,0 +1,2 @@
+{"id":"golden_001","prompt":"What is 12 + 30?","expected":{"type":"numeric","value":42,"tolerance":0}}
+{"id":"golden_002","prompt":"Define evals in one sentence.","expected":{"type":"length","max_words":20}}

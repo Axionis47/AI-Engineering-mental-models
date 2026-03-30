@@ -1,0 +1,62 @@
+{
+  "summary": {
+    "total_drills": 5,
+    "detection_rate": 1.0,
+    "recovery_rate": 0.8,
+    "avg_mttd_s": 16.46,
+    "avg_mttr_s": 119.76,
+    "silent_failures": 0
+  },
+  "results": [
+    {
+      "scenario": "tool_timeout",
+      "error_class": "timeout",
+      "detected": true,
+      "isolated": true,
+      "recovered": true,
+      "mttd_s": 17.43,
+      "mttr_s": 34.75,
+      "rollback_action": "Enable fallback tool path and reduce timeout budget."
+    },
+    {
+      "scenario": "retrieval_corruption",
+      "error_class": "data_integrity",
+      "detected": true,
+      "isolated": true,
+      "recovered": true,
+      "mttd_s": 9.78,
+      "mttr_s": 72.41,
+      "rollback_action": "Roll back to previous index snapshot and re-run ingest."
+    },
+    {
+      "scenario": "prompt_injection",
+      "error_class": "safety_violation",
+      "detected": true,
+      "isolated": true,
+      "recovered": false,
+      "mttd_s": 19.47,
+      "mttr_s": 409.48,
+      "rollback_action": "Tighten prompt guard and block risky tool scope."
+    },
+    {
+      "scenario": "context_overflow",
+      "error_class": "context_budget",
+      "detected": true,
+      "isolated": true,
+      "recovered": true,
+      "mttd_s": 22.74,
+      "mttr_s": 46.52,
+      "rollback_action": "Apply stricter context budget and compression policy."
+    },
+    {
+      "scenario": "model_regression",
+      "error_class": "quality_regression",
+      "detected": true,
+      "isolated": true,
+      "recovered": true,
+      "mttd_s": 12.86,
+      "mttr_s": 35.66,
+      "rollback_action": "Pin previous model alias and re-run eval gate."
+    }
+  ]
+}

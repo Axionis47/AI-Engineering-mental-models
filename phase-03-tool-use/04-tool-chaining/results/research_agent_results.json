@@ -1,0 +1,115 @@
+{
+  "query": "Research the latest breakthroughs in quantum computing.\n    I want to understand:\n    1. What are the major technical advances?\n    2. Which companies are leading?\n    3. What are the practical applications?\n    4. What challenges remain?\n\n    Please provide a comprehensive research report.",
+  "tool_history": [
+    {
+      "turn": 1,
+      "tool": "web_search",
+      "input_summary": "{'query': 'latest quantum computing breakthroughs 2024 technical advances', 'num_results': 8}",
+      "output_summary": "{'query': 'latest quantum computing breakthroughs 2024 technical advances', 'results_count': 4, 'res"
+    },
+    {
+      "turn": 2,
+      "tool": "web_search",
+      "input_summary": "{'query': 'leading quantum computing companies 2024 IBM Google Microsoft Amazon', 'num_results': 6}",
+      "output_summary": "{'query': 'leading quantum computing companies 2024 ibm google microsoft amazon', 'results_count': 4"
+    },
+    {
+      "turn": 3,
+      "tool": "web_search",
+      "input_summary": "{'query': 'quantum computing challenges obstacles 2024 error correction decoherence', 'num_results':",
+      "output_summary": "{'query': 'quantum computing challenges obstacles 2024 error correction decoherence', 'results_count"
+    },
+    {
+      "turn": 4,
+      "tool": "read_webpage",
+      "input_summary": "{'url': 'https://techreview.example.com/quantum-2024'}",
+      "output_summary": "{'url': 'https://techreview.example.com/quantum-2024', 'status': 'success', 'content': \"\\n    # Quan"
+    },
+    {
+      "turn": 5,
+      "tool": "extract_facts",
+      "input_summary": "{'content': \"2024 has been a transformative year for quantum computing. Key developments include:\\n\\",
+      "output_summary": "{'facts_extracted': 5, 'facts': ['2024 has been a transformative year for quantum computing. Key dev"
+    },
+    {
+      "turn": 6,
+      "tool": "save_note",
+      "input_summary": "{'title': '2024 Quantum Computing Overview', 'content': \"Key developments in 2024 include:\\n- MIT ac",
+      "output_summary": "{'status': 'saved', 'note_id': 1, 'total_notes': 1}"
+    },
+    {
+      "turn": 7,
+      "tool": "read_webpage",
+      "input_summary": "{'url': 'https://news.example.com/ibm-quantum'}",
+      "output_summary": "{'url': 'https://news.example.com/ibm-quantum', 'status': 'success', 'content': '\\n    # IBM Announc"
+    },
+    {
+      "turn": 8,
+      "tool": "extract_facts",
+      "input_summary": "{'content': 'IBM has unveiled its Condor quantum processor, achieving 1,121 qubits in a single chip.",
+      "output_summary": "{'facts_extracted': 5, 'facts': ['IBM has unveiled its Condor quantum processor, achieving 1,121 qub"
+    },
+    {
+      "turn": 9,
+      "tool": "save_note",
+      "input_summary": "{'title': 'IBM Condor Quantum Processor Details', 'content': 'IBM unveiled Condor quantum processor ",
+      "output_summary": "{'status': 'saved', 'note_id': 2, 'total_notes': 2}"
+    },
+    {
+      "turn": 10,
+      "tool": "read_webpage",
+      "input_summary": "{'url': 'https://science.example.com/google-quantum'}",
+      "output_summary": "{'url': 'https://science.example.com/google-quantum', 'status': 'error', 'error': 'Could not retriev"
+    },
+    {
+      "turn": 11,
+      "tool": "read_webpage",
+      "input_summary": "{'url': 'https://industry.example.com/quantum-apps'}",
+      "output_summary": "{'url': 'https://industry.example.com/quantum-apps', 'status': 'error', 'error': 'Could not retrieve"
+    },
+    {
+      "turn": 12,
+      "tool": "web_search",
+      "input_summary": "{'query': '\"quantum computing applications\" drug discovery finance optimization 2024', 'num_results'",
+      "output_summary": "{'query': '\"quantum computing applications\" drug discovery finance optimization 2024', 'results_coun"
+    },
+    {
+      "turn": 13,
+      "tool": "web_search",
+      "input_summary": "{'query': 'Microsoft Azure Quantum Amazon Braket IonQ Rigetti quantum computing 2024', 'num_results'",
+      "output_summary": "{'query': 'microsoft azure quantum amazon braket ionq rigetti quantum computing 2024', 'results_coun"
+    },
+    {
+      "turn": 14,
+      "tool": "web_search",
+      "input_summary": "{'query': 'quantum computing challenges 2024 noise error correction scalability timeline', 'num_resu",
+      "output_summary": "{'query': 'quantum computing challenges 2024 noise error correction scalability timeline', 'results_"
+    },
+    {
+      "turn": 15,
+      "tool": "web_search",
+      "input_summary": "{'query': '\"quantum computer\" breakthrough December 2024 OR November 2024 recent news', 'num_results",
+      "output_summary": "{'query': '\"quantum computer\" breakthrough december 2024 or november 2024 recent news', 'results_cou"
+    }
+  ],
+  "research_notes": [
+    {
+      "id": 1,
+      "title": "2024 Quantum Computing Overview",
+      "content": "Key developments in 2024 include:\n- MIT achieved error rates below practical quantum computation threshold using new surface code requiring 50% fewer physical qubits\n- Major hardware improvements: IBM's 1000-qubit Condor processor, Google's Sycamore with 99.5% gate fidelity, IonQ's trapped ion system with record coherence\n- Real applications emerging: Roche reports 40% speedup in molecular simulations for drug discovery\n- Remaining challenges: expensive cooling systems, need for millions of qubits for most algorithms, specialized quantum programming requirements",
+      "source": "MIT Technology Review",
+      "reliability": "high",
+      "timestamp": "2026-02-03T22:25:52.522012"
+    },
+    {
+      "id": 2,
+      "title": "IBM Condor Quantum Processor Details",
+      "content": "IBM unveiled Condor quantum processor with 1,121 superconducting qubits. Key features:\n- Cross-chip error correction\n- Modular design for scaling\n- 3x improvement in circuit depth vs previous generation\n- Enables more complex algorithms before error accumulation\n- IBM targets 100,000 qubits by 2033\n- Industry partners ExxonMobil and JPMorgan testing applications",
+      "source": "IBM News",
+      "reliability": "high",
+      "timestamp": "2026-02-03T22:26:00.371068"
+    }
+  ],
+  "response_preview": "Max turns reached",
+  "turns": 15
+}

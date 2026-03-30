@@ -1,0 +1,45 @@
+{
+  "lab_id": "L05",
+  "title": "Multi-Agent Orchestration",
+  "duration_min": 90,
+  "critical": true,
+  "prereqs": [
+    "phase-05-multi-agent/README.md"
+  ],
+  "commands": [
+    {
+      "name": "monolithic_agent",
+      "run": "python3 interview-prep/run_module.py phase-05-multi-agent/01-single-vs-multi/monolithic_agent.py",
+      "optional": true,
+      "timeout_s": 240
+    },
+    {
+      "name": "specialized_agents",
+      "run": "python3 interview-prep/run_module.py phase-05-multi-agent/01-single-vs-multi/specialized_agents.py",
+      "optional": true,
+      "timeout_s": 240
+    },
+    {
+      "name": "hierarchical_orchestration",
+      "run": "python3 interview-prep/run_module.py phase-05-multi-agent/03-orchestration/hierarchical.py",
+      "optional": true,
+      "timeout_s": 240
+    }
+  ],
+  "required_outputs": [
+    {
+      "path": "labs/results/L05/orchestration_decision.md",
+      "kind": "evidence",
+      "description": "Decision memo for multi-agent justification."
+    },
+    {
+      "path": "labs/results/L05/checkoff.json",
+      "kind": "checkoff",
+      "description": "Lab checkoff status and notes."
+    }
+  ],
+  "pass_criteria": [
+    "Decision memo states why multi-agent is justified.",
+    "Decision memo includes at least one complexity-cost mitigation."
+  ]
+}

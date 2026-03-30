@@ -1,0 +1,64 @@
+{
+  "lab_id": "L11",
+  "title": "LoRA and QLoRA Fundamentals",
+  "generated_at_utc": "2026-02-27T01:48:14.852115+00:00",
+  "hard_failure_count": 0,
+  "steps": [
+    {
+      "name": "full_finetune_cost",
+      "command": "python3 interview-prep/run_module.py phase-11-fine-tuning/03-lora-explained/full_finetune_cost.py",
+      "cwd": "/Users/sid47/AI_Engineering/agentic-ai-fundamentals",
+      "optional": false,
+      "returncode": 0,
+      "duration_s": 0.29,
+      "passed": true,
+      "stdout_tail": "======================================================================\nTHE PUNCHLINE: Why Full Fine-Tuning Is Usually Wrong\n======================================================================\n\n  For a 7B model with 10K examples:\n  - Memory: ~100 GB (need expensive GPU)\n  - Time: Hours to days\n  - Cost: $50-500 depending on setup\n  - Risk: Catastrophic forgetting of general knowledge\n  - All parameters change: Hard to debug what went wrong\n\n  And here is the kicker:\n  MOST of those 7 billion parameters do not need to change.\n\n  Research shows that the intrinsic dimensionality of fine-tuning\n  is MUCH lower than the full parameter count. You can achieve 90-99%\n  of full fine-tuning performance by updating less than 1% of parameters.\n\n  That insight is called LoRA.\n\n  --> Next: Run lora_mechanics.py to see HOW LoRA achieves this.\n\nResults saved to /Users/sid47/AI_Engineering/agentic-ai-fundamentals/phase-11-fine-tuning/03-lora-explained/results/full_finetune_cost.json\n[run_module] cwd=/Users/sid47/AI_Engineering/agentic-ai-fundamentals/phase-11-fine-tuning/03-lora-explained\n[run_module] cmd=/usr/local/bin/python3 full_finetune_cost.py",
+      "stderr_tail": ""
+    },
+    {
+      "name": "lora_mechanics",
+      "command": "python3 interview-prep/run_module.py phase-11-fine-tuning/03-lora-explained/lora_mechanics.py",
+      "cwd": "/Users/sid47/AI_Engineering/agentic-ai-fundamentals",
+      "optional": false,
+      "returncode": 0,
+      "duration_s": 0.092,
+      "passed": true,
+      "stdout_tail": "    Adapter size: 1,024 bytes (1.0 KB)\n    Output delta from base: 0.0270\n    Swap time: instant (just load B and A)\n\n  [Code Review]\n    Adapter size: 1,024 bytes (1.0 KB)\n    Output delta from base: 0.0129\n    Swap time: instant (just load B and A)\n\n  Compare to full model weight: 4,096 bytes (4.0 KB)\n  Each adapter is 25.0% of full weight size\n\n  THE POWER OF LoRA:\n  - One base model serves multiple tasks\n  - Each adapter is tiny (megabytes, not gigabytes)\n  - Swap adapters in milliseconds\n  - No need to store multiple full model copies\n  - Deploy one model, many behaviors\n\n\nResults saved to /Users/sid47/AI_Engineering/agentic-ai-fundamentals/phase-11-fine-tuning/03-lora-explained/results/lora_mechanics.json\n\n--> Next: Run quantization_basics.py to see how quantization complements LoRA.\n[run_module] cwd=/Users/sid47/AI_Engineering/agentic-ai-fundamentals/phase-11-fine-tuning/03-lora-explained\n[run_module] cmd=/usr/local/bin/python3 lora_mechanics.py",
+      "stderr_tail": "  original_output = x @ self.W_frozen\n/Users/sid47/AI_Engineering/agentic-ai-fundamentals/phase-11-fine-tuning/03-lora-explained/lora_mechanics.py:178: RuntimeWarning: divide by zero encountered in matmul\n  original_only = x @ lora.W_frozen\n/Users/sid47/AI_Engineering/agentic-ai-fundamentals/phase-11-fine-tuning/03-lora-explained/lora_mechanics.py:178: RuntimeWarning: overflow encountered in matmul\n  original_only = x @ lora.W_frozen\n/Users/sid47/AI_Engineering/agentic-ai-fundamentals/phase-11-fine-tuning/03-lora-explained/lora_mechanics.py:178: RuntimeWarning: invalid value encountered in matmul\n  original_only = x @ lora.W_frozen\n/Users/sid47/AI_Engineering/agentic-ai-fundamentals/phase-11-fine-tuning/03-lora-explained/lora_mechanics.py:132: RuntimeWarning: divide by zero encountered in matmul\n  return self.W_frozen + (self.B @ self.A) * self.scaling\n/Users/sid47/AI_Engineering/agentic-ai-fundamentals/phase-11-fine-tuning/03-lora-explained/lora_mechanics.py:132: RuntimeWarning: overflow encountered in matmul\n  return self.W_frozen + (self.B @ self.A) * self.scaling\n/Users/sid47/AI_Engineering/agentic-ai-fundamentals/phase-11-fine-tuning/03-lora-explained/lora_mechanics.py:132: RuntimeWarning: invalid value encountered in matmul\n  return self.W_frozen + (self.B @ self.A) * self.scaling\n/Users/sid47/AI_Engineering/agentic-ai-fundamentals/phase-11-fine-tuning/03-lora-explained/lora_mechanics.py:194: RuntimeWarning: divide by zero encountered in matmul\n  output_merged = x @ W_merged\n/Users/sid47/AI_Engineering/agentic-ai-fundamentals/phase-11-fine-tuning/03-lora-explained/lora_mechanics.py:194: RuntimeWarning: overflow encountered in matmul\n  output_merged = x @ W_merged\n/Users/sid47/AI_Engineering/agentic-ai-fundamentals/phase-11-fine-tuning/03-lora-explained/lora_mechanics.py:194: RuntimeWarning: invalid value encountered in matmul\n  output_merged = x @ W_merged\n/Users/sid47/AI_Engineering/agentic-ai-fundamentals/phase-11-fine-tuning/03-lora-explained/lora_mechanics.py:309: RuntimeWarning: divide by zero encountered in matmul\n  W_merged = base_W + (B @ A) * 2.0  # alpha/r = 2.0\n/Users/sid47/AI_Engineering/agentic-ai-fundamentals/phase-11-fine-tuning/03-lora-explained/lora_mechanics.py:309: RuntimeWarning: overflow encountered in matmul\n  W_merged = base_W + (B @ A) * 2.0  # alpha/r = 2.0\n/Users/sid47/AI_Engineering/agentic-ai-fundamentals/phase-11-fine-tuning/03-lora-explained/lora_mechanics.py:309: RuntimeWarning: invalid value encountered in matmul\n  W_merged = base_W + (B @ A) * 2.0  # alpha/r = 2.0"
+    },
+    {
+      "name": "quantization_basics",
+      "command": "python3 interview-prep/run_module.py phase-11-fine-tuning/03-lora-explained/quantization_basics.py",
+      "cwd": "/Users/sid47/AI_Engineering/agentic-ai-fundamentals",
+      "optional": false,
+      "returncode": 0,
+      "duration_s": 0.081,
+      "passed": true,
+      "stdout_tail": "  - Base model (INT4):    ~3.5 GB\n  - LoRA adapters (fp16): ~0.02 GB\n  - Optimizer states:     ~0.04 GB (only for LoRA params!)\n  - Activations:          ~2-4 GB (depends on batch size)\n  - TOTAL:                ~6-8 GB  <-- Fits on RTX 3090/4090!\n\n  Memory Comparison for 7B Model Fine-Tuning:\n\n  Method                    Model      Gradients    Optimizer    Total      GPU Needed\n  ------------------------- ---------- ------------ ------------ ---------- ---------------\n  Full FP32 Fine-tune       28.0       28.00        56.00        112.00     8x A100\n  Full FP16 Fine-tune       14.0       14.00        28.00        56.00      A100 80GB\n  LoRA FP16                 14.0       0.02         0.04         14.06      RTX 3090\n  QLoRA (4-bit)             3.5        0.02         0.04         3.56       RTX 3090\n\n  QLoRA makes fine-tuning accessible to everyone:\n  - 7B model: RTX 3090 ($800) instead of A100 ($10,000+)\n  - 13B model: RTX 4090 ($1,500) instead of A100 80GB\n  - Quality loss from 4-bit quantization: typically <1% on benchmarks\n\n  --> Next module: Hands-on SFT with actual model fine-tuning.\n\nResults saved to /Users/sid47/AI_Engineering/agentic-ai-fundamentals/phase-11-fine-tuning/03-lora-explained/results/quantization_basics.json\n[run_module] cwd=/Users/sid47/AI_Engineering/agentic-ai-fundamentals/phase-11-fine-tuning/03-lora-explained\n[run_module] cmd=/usr/local/bin/python3 quantization_basics.py",
+      "stderr_tail": ""
+    },
+    {
+      "name": "sft_lora_optional",
+      "command": "python3 interview-prep/run_module.py phase-11-fine-tuning/04-hands-on-sft/sft_lora.py",
+      "cwd": "/Users/sid47/AI_Engineering/agentic-ai-fundamentals",
+      "optional": true,
+      "returncode": 0,
+      "duration_s": 8.423,
+      "passed": true,
+      "stdout_tail": "    from peft import LoraConfig, get_peft_model\n    from trl import SFTTrainer, SFTConfig\n\n    # Load model and tokenizer\n    model = AutoModelForCausalLM.from_pretrained(\"TinyLlama/TinyLlama-1.1B-Chat-v1.0\")\n    tokenizer = AutoTokenizer.from_pretrained(\"TinyLlama/TinyLlama-1.1B-Chat-v1.0\")\n\n    # Apply LoRA\n    lora_config = LoraConfig(r=8, lora_alpha=16, target_modules=[\"q_proj\",\"v_proj\"])\n    model = get_peft_model(model, lora_config)\n\n    # Train\n    trainer = SFTTrainer(model=model, tokenizer=tokenizer, train_dataset=dataset,\n                         args=SFTConfig(output_dir=\"./output\", num_train_epochs=3))\n    trainer.train()\n\n    # Save LoRA adapter (not the full model!)\n    model.save_pretrained(\"./lora_adapter\")\n\n\n  Results saved to /Users/sid47/AI_Engineering/agentic-ai-fundamentals/phase-11-fine-tuning/04-hands-on-sft/results/sft_training.json\n\n  --> Next: Run merge_and_test.py to merge and test the adapter.\n[run_module] cwd=/Users/sid47/AI_Engineering/agentic-ai-fundamentals/phase-11-fine-tuning/04-hands-on-sft\n[run_module] cmd=/usr/local/bin/python3 sft_lora.py",
+      "stderr_tail": ""
+    },
+    {
+      "name": "merge_and_test_optional",
+      "command": "python3 interview-prep/run_module.py phase-11-fine-tuning/04-hands-on-sft/merge_and_test.py",
+      "cwd": "/Users/sid47/AI_Engineering/agentic-ai-fundamentals",
+      "optional": true,
+      "returncode": 0,
+      "duration_s": 2.879,
+      "passed": true,
+      "stdout_tail": "  \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\n--- Step 5: Deployment Options ---\n\n  Option A: Keep adapter separate\n    Base model: 4.4 GB (shared across tasks)\n    LoRA adapter: 11.0 MB per task\n    Pros: Multiple tasks share one base, easy adapter swapping\n    Cons: Slightly more complex inference code\n\n  Option B: Merge into single model\n    Merged model: 4.4 GB (one per task)\n    Pros: Simple deployment, zero inference overhead\n    Cons: Need separate model copy per task\n\n  RECOMMENDATION:\n    - Development/experimentation: Keep separate (easy to swap)\n    - Production single-task: Merge for simplicity\n    - Production multi-task: Keep separate, swap adapters\n\n  Results saved to /Users/sid47/AI_Engineering/agentic-ai-fundamentals/phase-11-fine-tuning/04-hands-on-sft/results/merge_test.json\n\n  --> Next: Run 05-finetune-eval/base_vs_finetuned.py to evaluate.\n[run_module] cwd=/Users/sid47/AI_Engineering/agentic-ai-fundamentals/phase-11-fine-tuning/04-hands-on-sft\n[run_module] cmd=/usr/local/bin/python3 merge_and_test.py",
+      "stderr_tail": "/Users/sid47/AI_Engineering/agentic-ai-fundamentals/phase-11-fine-tuning/04-hands-on-sft/merge_and_test.py:119: RuntimeWarning: divide by zero encountered in matmul\n  delta = (B @ A) * scaling\n/Users/sid47/AI_Engineering/agentic-ai-fundamentals/phase-11-fine-tuning/04-hands-on-sft/merge_and_test.py:119: RuntimeWarning: overflow encountered in matmul\n  delta = (B @ A) * scaling\n/Users/sid47/AI_Engineering/agentic-ai-fundamentals/phase-11-fine-tuning/04-hands-on-sft/merge_and_test.py:119: RuntimeWarning: invalid value encountered in matmul\n  delta = (B @ A) * scaling\n/Users/sid47/AI_Engineering/agentic-ai-fundamentals/phase-11-fine-tuning/04-hands-on-sft/merge_and_test.py:125: RuntimeWarning: divide by zero encountered in matmul\n  output_separate = x @ W_original + (x @ B @ A) * scaling\n/Users/sid47/AI_Engineering/agentic-ai-fundamentals/phase-11-fine-tuning/04-hands-on-sft/merge_and_test.py:125: RuntimeWarning: overflow encountered in matmul\n  output_separate = x @ W_original + (x @ B @ A) * scaling\n/Users/sid47/AI_Engineering/agentic-ai-fundamentals/phase-11-fine-tuning/04-hands-on-sft/merge_and_test.py:125: RuntimeWarning: invalid value encountered in matmul\n  output_separate = x @ W_original + (x @ B @ A) * scaling\n/Users/sid47/AI_Engineering/agentic-ai-fundamentals/phase-11-fine-tuning/04-hands-on-sft/merge_and_test.py:126: RuntimeWarning: divide by zero encountered in matmul\n  output_merged = x @ W_merged\n/Users/sid47/AI_Engineering/agentic-ai-fundamentals/phase-11-fine-tuning/04-hands-on-sft/merge_and_test.py:126: RuntimeWarning: overflow encountered in matmul\n  output_merged = x @ W_merged\n/Users/sid47/AI_Engineering/agentic-ai-fundamentals/phase-11-fine-tuning/04-hands-on-sft/merge_and_test.py:126: RuntimeWarning: invalid value encountered in matmul\n  output_merged = x @ W_merged"
+    }
+  ],
+  "checkoff_path": "/Users/sid47/AI_Engineering/agentic-ai-fundamentals/labs/results/L11/checkoff.json"
+}

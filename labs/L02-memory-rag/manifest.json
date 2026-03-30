@@ -1,0 +1,43 @@
+{
+  "lab_id": "L02",
+  "title": "Memory and Retrieval Fundamentals",
+  "duration_min": 90,
+  "critical": false,
+  "prereqs": [
+    "phase-02-memory-context/README.md"
+  ],
+  "commands": [
+    {
+      "name": "naive_vector_search",
+      "run": "python3 interview-prep/run_module.py phase-02-memory-context/03-vector-stores/naive_search.py"
+    },
+    {
+      "name": "faiss_intro",
+      "run": "python3 interview-prep/run_module.py phase-02-memory-context/03-vector-stores/faiss_intro.py",
+      "optional": true,
+      "timeout_s": 240
+    },
+    {
+      "name": "rag_minimal",
+      "run": "python3 interview-prep/run_module.py phase-02-memory-context/03-vector-stores/rag_minimal.py",
+      "optional": true,
+      "timeout_s": 240
+    }
+  ],
+  "required_outputs": [
+    {
+      "path": "labs/results/L02/retrieval_tradeoff.md",
+      "kind": "evidence",
+      "description": "Document retrieval quality versus token cost tradeoffs."
+    },
+    {
+      "path": "labs/results/L02/checkoff.json",
+      "kind": "checkoff",
+      "description": "Lab checkoff status and notes."
+    }
+  ],
+  "pass_criteria": [
+    "Artifact compares at least two retrieval approaches.",
+    "Artifact includes one quality-versus-cost decision."
+  ]
+}

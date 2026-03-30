@@ -1,0 +1,44 @@
+[
+  {
+    "category": "Mathematics",
+    "question": "What is 2847 \u00d7 3912?",
+    "llm_answer": "2847 \u00d7 3912 = 11,138,064",
+    "actual_answer": "11137464",
+    "limitation": "LLMs don't compute; they pattern-match from training"
+  },
+  {
+    "category": "Mathematics",
+    "question": "What is the square root of 7921?",
+    "llm_answer": "89\n\nThe square root of 7921 is 89.",
+    "actual_answer": "89",
+    "limitation": "No actual calculation capability"
+  },
+  {
+    "category": "Real-time Data",
+    "question": "What is the current temperature in Tokyo right now?",
+    "llm_answer": "I don't have access to real-time weather data, so I can't tell you the current temperature in Tokyo right now. To get the current temperature, I'd recommend checking:\n\n- Weather.com\n- AccuWeather\n- Your phone's weather app\n- Google search for \"Tokyo temperature\"\n- Japan Meteorological Agency website\n\nThese sources will give you the exact current temperature and conditions in Tokyo.",
+    "actual_answer": "Requires API call",
+    "limitation": "Training data is static; can't access current weather"
+  },
+  {
+    "category": "Real-time Data",
+    "question": "What day of the week is it today (2026-02-03)?",
+    "llm_answer": "Tuesday",
+    "actual_answer": "Tuesday",
+    "limitation": "May not know current date in real-time"
+  },
+  {
+    "category": "Current Events",
+    "question": "What is the current stock price of Apple (AAPL)?",
+    "llm_answer": "I don't have access to real-time stock market data, so I cannot provide Apple's current stock price. Stock prices change continuously during trading hours.\n\nTo get Apple's (AAPL) current stock price, I recommend checking:\n- Financial websites like Yahoo Finance, Google Finance, or Bloomberg\n- Your brokerage app\n- Apple's investor relations page\n\nThe stock market is open Monday-Friday, 9:30 AM to 4:00 PM EST, with after-hours trading available on many platforms.",
+    "actual_answer": "Changes every second",
+    "limitation": "Stock prices require real-time API"
+  },
+  {
+    "category": "Complex Calculation",
+    "question": "If I invest $10,000 at 7.5% annual interest compounded monthly, how much will I have after 5 years?",
+    "llm_answer": "You will have **$15,306.89** after 5 years.\n\nThis is calculated using the compound interest formula:\nA = P(1 + r/n)^(nt)\n\nWhere:\n- P = $10,000 (principal)\n- r = 7.5% = 0.075 (annual interest rate)\n- n = 12 (compounded monthly)\n- t = 5 years\n\nA = $10,000(1 + 0.075/12)^(12\u00d75) = $10,000(1.00625)^60 = $15,306.89",
+    "actual_answer": "14532.94",
+    "limitation": "Complex compound interest calculation"
+  }
+]

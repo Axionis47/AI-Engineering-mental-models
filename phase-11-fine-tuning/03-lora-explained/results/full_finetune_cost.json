@@ -1,0 +1,39 @@
+{
+  "model_memory_requirements": {
+    "GPT-2 Small": {
+      "params": 124000000,
+      "fp32_total_bytes": 1984000000.0,
+      "mixed_precision_total_bytes": 1984000000.0
+    },
+    "GPT-2 Large": {
+      "params": 774000000,
+      "fp32_total_bytes": 12384000000.0,
+      "mixed_precision_total_bytes": 12384000000.0
+    },
+    "LLaMA-2 7B": {
+      "params": 6738000000,
+      "fp32_total_bytes": 107808000000.0,
+      "mixed_precision_total_bytes": 107808000000.0
+    },
+    "LLaMA-2 13B": {
+      "params": 13015000000,
+      "fp32_total_bytes": 208240000000.0,
+      "mixed_precision_total_bytes": 208240000000.0
+    },
+    "LLaMA-2 70B": {
+      "params": 68976000000,
+      "fp32_total_bytes": 1103616000000.0,
+      "mixed_precision_total_bytes": 1103616000000.0
+    },
+    "Mistral 7B": {
+      "params": 7242000000,
+      "fp32_total_bytes": 115872000000.0,
+      "mixed_precision_total_bytes": 115872000000.0
+    },
+    "GPT-4 (estimated)": {
+      "params": 1760000000000,
+      "fp32_total_bytes": 28160000000000.0,
+      "mixed_precision_total_bytes": 28160000000000.0
+    }
+  }
+}

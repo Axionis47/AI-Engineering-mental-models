@@ -1,0 +1,62 @@
+[
+  {
+    "question": "What is 15% of 230?",
+    "tool_calls": [
+      {
+        "tool": "do_math",
+        "input": {
+          "input": "15% of 230"
+        }
+      }
+    ],
+    "issues": [
+      "Used vague 'do_math' - unclear what operation"
+    ],
+    "response": "I'll calculate 15% of 230 for you."
+  },
+  {
+    "question": "What's the weather in Paris?",
+    "tool_calls": [
+      {
+        "tool": "get_info",
+        "input": {
+          "thing": "weather in Paris"
+        }
+      }
+    ],
+    "issues": [
+      "Chose between overlapping tools - picked 'get_info'"
+    ],
+    "response": "I'll help you get the weather information for Paris."
+  },
+  {
+    "question": "Convert 100 kilometers to miles",
+    "tool_calls": [
+      {
+        "tool": "convert",
+        "input": {
+          "value": "100",
+          "from": "kilometers",
+          "to": "miles"
+        }
+      }
+    ],
+    "issues": [],
+    "response": "I'll convert 100 kilometers to miles for you."
+  },
+  {
+    "question": "Find information about Python programming",
+    "tool_calls": [
+      {
+        "tool": "get_info",
+        "input": {
+          "thing": "Python programming"
+        }
+      }
+    ],
+    "issues": [
+      "Chose between overlapping tools - picked 'get_info'"
+    ],
+    "response": "I'll help you find information about Python programming."
+  }
+]

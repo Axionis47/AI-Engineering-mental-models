@@ -1,0 +1,44 @@
+{
+  "lab_id": "L07",
+  "title": "Agentic Evaluation Lab",
+  "duration_min": 90,
+  "critical": true,
+  "prereqs": [
+    "phase-07-agentic-evals/README.md"
+  ],
+  "commands": [
+    {
+      "name": "generate_sample_results",
+      "run": "python3 phase-07-agentic-evals/scripts/generate_sample_results.py"
+    },
+    {
+      "name": "run_mock_eval_harness",
+      "run": "python3 phase-07-agentic-evals/04-harness/runner.py --agent mock --evals phase-07-agentic-evals/04-harness/evals.json --out labs/results/L07/eval_runner_results.jsonl --summary labs/results/L07/eval_runner_summary.json"
+    },
+    {
+      "name": "stats_report",
+      "run": "python3 phase-07-agentic-evals/scripts/stats_report.py --results phase-07-agentic-evals/results/sample_runs/results.jsonl --out labs/results/L07/eval_report.json"
+    }
+  ],
+  "required_outputs": [
+    {
+      "path": "labs/results/L07/eval_report.json",
+      "kind": "report",
+      "description": "Statistical eval report generated from sample runs."
+    },
+    {
+      "path": "labs/results/L07/eval_interpretation.md",
+      "kind": "evidence",
+      "description": "Interpret confidence intervals and baseline deltas."
+    },
+    {
+      "path": "labs/results/L07/checkoff.json",
+      "kind": "checkoff",
+      "description": "Lab checkoff status and notes."
+    }
+  ],
+  "pass_criteria": [
+    "Interpretation explains baseline versus candidate changes.",
+    "Interpretation includes confidence implications and release decision impact."
+  ]
+}

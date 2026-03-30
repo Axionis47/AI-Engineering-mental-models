@@ -1,0 +1,44 @@
+{
+  "lab_id": "L08",
+  "title": "Production Infra and LLMOps Controls",
+  "duration_min": 90,
+  "critical": true,
+  "prereqs": [
+    "phase-08-production/README.md",
+    "production-track/README.md"
+  ],
+  "commands": [
+    {
+      "name": "retry_demo",
+      "run": "python3 phase-08-production/01-reliability/retry_demo.py"
+    },
+    {
+      "name": "structured_logging",
+      "run": "python3 phase-08-production/02-observability/structured_logging.py"
+    },
+    {
+      "name": "monitoring_demo",
+      "run": "python3 phase-08-production/06-llmops/monitoring_demo.py"
+    },
+    {
+      "name": "canary_gate_pass_threshold",
+      "run": "python3 phase-08-production/06-llmops/canary_gate.py --summary phase-08-production/06-llmops/sample_summary.json --min-success 0.75 --max-p95 2000 --max-cost 0.01 --max-safety-violations 0"
+    }
+  ],
+  "required_outputs": [
+    {
+      "path": "labs/results/L08/release_gate_memo.md",
+      "kind": "evidence",
+      "description": "Release gate memo with block and pass conditions."
+    },
+    {
+      "path": "labs/results/L08/checkoff.json",
+      "kind": "checkoff",
+      "description": "Lab checkoff status and notes."
+    }
+  ],
+  "pass_criteria": [
+    "Memo lists explicit block and pass thresholds.",
+    "Memo includes rollback logic for failed canary."
+  ]
+}

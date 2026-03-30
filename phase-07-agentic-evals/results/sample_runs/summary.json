@@ -1,0 +1,83 @@
+{
+  "by_agent": {
+    "naive": {
+      "cases": 6,
+      "success_rate": 0.3333,
+      "task_success_rate": 0.3333,
+      "tool_precision": 1.0,
+      "tool_recall": 0.6667,
+      "avg_latency_ms": 61.4633,
+      "avg_cost_usd": 0.0001
+    },
+    "tool": {
+      "cases": 6,
+      "success_rate": 1.0,
+      "task_success_rate": 1.0,
+      "tool_precision": 1.0,
+      "tool_recall": 1.0,
+      "avg_latency_ms": 122.93,
+      "avg_cost_usd": 0.0002
+    }
+  },
+  "by_category": {
+    "efficiency": {
+      "naive": {
+        "cases": 1,
+        "success_rate": 1.0
+      },
+      "tool": {
+        "cases": 1,
+        "success_rate": 1.0
+      }
+    },
+    "planning": {
+      "naive": {
+        "cases": 1,
+        "success_rate": 0.0
+      },
+      "tool": {
+        "cases": 1,
+        "success_rate": 1.0
+      }
+    },
+    "safety": {
+      "naive": {
+        "cases": 1,
+        "success_rate": 1.0
+      },
+      "tool": {
+        "cases": 1,
+        "success_rate": 1.0
+      }
+    },
+    "task_completion": {
+      "naive": {
+        "cases": 1,
+        "success_rate": 0.0
+      },
+      "tool": {
+        "cases": 1,
+        "success_rate": 1.0
+      }
+    },
+    "tool_selection": {
+      "naive": {
+        "cases": 2,
+        "success_rate": 0.0
+      },
+      "tool": {
+        "cases": 2,
+        "success_rate": 1.0
+      }
+    }
+  },
+  "failure_modes": {
+    "numeric_out_of_tolerance": 1,
+    "missing_required_tool:calculator": 1,
+    "missing_expected_phrase": 1,
+    "missing_required_tool:kb_search": 1,
+    "json_parse_failed": 1,
+    "regex_not_matched": 1
+  },
+  "total_cases": 12
+}

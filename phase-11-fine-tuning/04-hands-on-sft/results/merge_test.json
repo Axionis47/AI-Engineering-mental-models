@@ -1,0 +1,7 @@
+{
+  "mode": "real",
+  "merge_verified": true,
+  "merge_error": "mathematically exact (floating point precision)",
+  "test_examples": 3,
+  "deployment_recommendation": "Merge for single-task, keep separate for multi-task"
+}

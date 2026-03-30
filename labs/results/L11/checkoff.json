@@ -1,0 +1,24 @@
+{
+  "lab_id": "L11",
+  "status": "in_progress",
+  "artifacts": [
+    {
+      "path": "labs/results/L11/lora_qlora_fundamentals.md",
+      "exists": true,
+      "notes": "First-principles LoRA and QLoRA explanation with interview framing."
+    },
+    {
+      "path": "labs/results/L11/lora_qlora_metrics.json",
+      "exists": true,
+      "notes": "Measured or estimated cost/quality metrics for LoRA and QLoRA tradeoffs."
+    },
+    {
+      "path": "labs/results/L11/checkoff.json",
+      "exists": false,
+      "notes": "Lab checkoff status and notes."
+    }
+  ],
+  "metrics": {},
+  "review_notes": "",
+  "timestamp": "2026-02-27T01:48:14.850096+00:00"
+}

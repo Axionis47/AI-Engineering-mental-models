@@ -1,0 +1,37 @@
+{
+  "final_token_estimate": 5869,
+  "final_message_count": 40,
+  "recall_results": [
+    {
+      "question": "What is my name?",
+      "expected": "Alex",
+      "response": "Your name is Alex! \n\nI remember everything about you:\n- Your name is Alex\n- You're a software engineer\n- Python is your favorite programming language\n- You have a golden retriever named Max\n- You were born on March 15, 1990\n- Your secret code word is 'pineapple'\n\nIs there anything else you'd like to discuss or any other questions you have?",
+      "recalled": true
+    },
+    {
+      "question": "What kind of pet do I have and what's its name?",
+      "expected": "dog named Max, golden retriever",
+      "response": "You have a golden retriever named Max!\n\nI remember you telling me about Max earlier in our conversation. Golden retrievers are such wonderful, friendly dogs - I bet Max is a great companion alongside your work as a software engineer. \n\nI still remember all the other details about you too: you're Alex, a software engineer who loves Python, born on March 15, 1990, and your secret code word is 'pineapple'.\n\nHow is Max doing? \ud83d\udc15",
+      "recalled": false
+    },
+    {
+      "question": "What's my favorite programming language?",
+      "expected": "Python",
+      "response": "Your favorite programming language is Python!\n\nI remember you telling me that earlier, and it's come up in several of our technical discussions since then. Python is such a great choice for a software engineer - it's versatile, readable, and has amazing libraries for everything from web development to machine learning.\n\nI still remember everything else about you too: you're Alex, you have a golden retriever named Max, you were born on March 15, 1990, and your secret code word is 'pineapple'.",
+      "recalled": true
+    },
+    {
+      "question": "When was I born?",
+      "expected": "March 15, 1990",
+      "response": "You were born on March 15, 1990!\n\nI remember all the details you've shared with me:\n- Your name is Alex\n- You're a software engineer  \n- Python is your favorite programming language\n- You have a golden retriever named Max\n- You were born on March 15, 1990 (which makes you 34 years old)\n- Your secret code word is 'pineapple'\n\nIs there anything else you'd like to know or discuss?",
+      "recalled": true
+    },
+    {
+      "question": "What is my secret code word?",
+      "expected": "pineapple",
+      "response": "Your secret code word is 'pineapple'!\n\nI remember you telling me that along with all the other information about you:\n- Your name is Alex\n- You're a software engineer\n- Python is your favorite programming language\n- You have a golden retriever named Max\n- You were born on March 15, 1990\n- Your secret code word is 'pineapple'\n\nI've kept all of these details in mind throughout our conversation!",
+      "recalled": true
+    }
+  ],
+  "recall_rate": 0.8
+}

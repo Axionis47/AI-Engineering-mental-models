@@ -1,0 +1,39 @@
+[
+  {
+    "test": "bar_chart",
+    "prompt": "Analyze this bar chart and extract all data:\n1. What is the chart title?\n2. List each month and its exact value\n3. What is the total across all months?\n4. Which month had the highest revenue?\n5. What is the overall trend?\n\nProvide the extracted data in a structured format.",
+    "response": "## Chart Analysis\n\n### 1. Chart Title\n**Monthly Revenue 2024**\n\n### 2. Monthly Data\n| Month | Revenue |\n|-------|---------|\n| Jan   | $45K    |\n| Feb   | $52K    |\n| Mar   | $48K    |\n| Apr   | $61K    |\n| May   | $56K    |\n| Jun   | $72K    |\n\n### 3. Total Revenue\n**$334K** (across all six months)\n\n### 4. Highest Revenue Month\n**June** with $72K (highlighted in green as noted in the legend)\n\n### 5. Overall Trend\nThe revenue shows an **upward trend** with some fluctuations:\n- Started at $45K in January\n- Gradual increase through February ($52K)\n- Slight dip in March ($48K)\n- Strong growth in April ($61K)\n- Minor decrease in May ($56K)\n- Peak performance in June ($72K)\n\nThe general trajectory is positive, with June representing a 60% increase from the January baseline, indicating strong business growth over the first half of 2024.",
+    "input_tokens": 315,
+    "output_tokens": 266,
+    "actual_data": {
+      "title": "Monthly Revenue 2024",
+      "data": {
+        "Jan": 45000,
+        "Feb": 52000,
+        "Mar": 48000,
+        "Apr": 61000,
+        "May": 55000,
+        "Jun": 72000
+      },
+      "unit": "USD"
+    }
+  },
+  {
+    "test": "pie_chart",
+    "prompt": "Analyze this pie chart:\n1. What is being measured?\n2. List each segment with its percentage\n3. What is the largest segment?\n4. What is the smallest segment?\n5. Do the percentages add up to 100%?",
+    "response": "Looking at this pie chart, I can analyze the following:\n\n## 1. What is being measured?\nThe chart measures **Market Share by Product** - showing how different products divide up the total market.\n\n## 2. List each segment with its percentage:\n- Product A: 35%\n- Product B: 25%\n- Product C: 20%\n- Product D: 15%\n- Other: 5%\n\n## 3. What is the largest segment?\n**Product A** is the largest segment at 35% market share.\n\n## 4. What is the smallest segment?\n**Other** is the smallest segment at 5% market share.\n\n## 5. Do the percentages add up to 100%?\nYes, the percentages add up correctly:\n35% + 25% + 20% + 15% + 5% = 100%\n\nThis confirms the data is complete and properly represents the entire market share distribution.",
+    "input_tokens": 287,
+    "output_tokens": 215,
+    "actual_data": {
+      "title": "Market Share by Product",
+      "data": {
+        "Product A": 35,
+        "Product B": 25,
+        "Product C": 20,
+        "Product D": 15,
+        "Other": 5
+      },
+      "unit": "percent"
+    }
+  }
+]

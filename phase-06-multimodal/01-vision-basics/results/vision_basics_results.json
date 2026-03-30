@@ -1,0 +1,29 @@
+[
+  {
+    "test": "shape_recognition",
+    "prompt": "Describe what you see in this image. List all shapes, their colors, and their positions relative to each other.",
+    "response": "In this image titled \"Basic Shapes Test Image,\" I can see three geometric shapes arranged on a light gray background:\n\n1. **Rectangle** - A red/orange-red square or rectangle positioned in the upper left area of the image\n\n2. **Circle** - A blue circle located in the upper right area of the image\n\n3. **Triangle** - A green triangle positioned in the lower center area of the image\n\nEach shape is labeled with its name below it in black text. The shapes are evenly spaced and form a triangular arrangement overall, with the rectangle and circle on top and the triangle below and centered between them.",
+    "input_tokens": 200,
+    "output_tokens": 135,
+    "image_size_bytes": 6580,
+    "image_format": "PNG"
+  },
+  {
+    "test": "chart_reading",
+    "prompt": "This is a bar chart. Extract all the data: What are the labels? What are the values? What is the trend?",
+    "response": "Based on the bar chart, here is the extracted data:\n\n**Labels:**\n- X-axis: Q1, Q2, Q3, Q4 (quarterly periods)\n- Y-axis: Dollar amounts from $0 to $100K\n- Title: Quarterly Sales (2024)\n\n**Values:**\n- Q1: $50K\n- Q2: $75K\n- Q3: $95K\n- Q4: $85K\n\n**Trend:**\nThe sales data shows an overall upward trend through the first three quarters, with steady growth from Q1 to Q3 ($50K \u2192 $75K \u2192 $95K). However, there's a decline in Q4 to $85K, representing a $10K drop from the peak in Q3. Despite the Q4 dip, the overall annual trend shows strong growth, with Q4 still significantly higher than Q1 ($35K increase overall).",
+    "input_tokens": 202,
+    "output_tokens": 209,
+    "image_size_bytes": 8512,
+    "image_format": "PNG"
+  },
+  {
+    "test": "spatial_reasoning",
+    "prompt": "Answer these spatial questions:\n1. Which shape is on the left side?\n2. Which shape is at the bottom?\n3. What color is the shape in the top-right area?",
+    "response": "Looking at the image, I can answer these spatial questions:\n\n1. **Which shape is on the left side?**\n   The Rectangle (red square shape) is on the left side.\n\n2. **Which shape is at the bottom?**\n   The Triangle (green triangle) is at the bottom.\n\n3. **What color is the shape in the top-right area?**\n   The shape in the top-right area is blue (it's the circle).",
+    "input_tokens": 217,
+    "output_tokens": 103,
+    "image_size_bytes": 6580,
+    "image_format": "PNG"
+  }
+]

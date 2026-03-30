@@ -1,0 +1,47 @@
+{
+  "lab_id": "L06",
+  "title": "Async, Streaming, and Event Patterns",
+  "duration_min": 90,
+  "critical": false,
+  "prereqs": [
+    "phase-12-streaming-async/README.md"
+  ],
+  "commands": [
+    {
+      "name": "sequential_tools",
+      "run": "python3 interview-prep/run_module.py phase-12-streaming-async/02-async-patterns/sequential_tools.py"
+    },
+    {
+      "name": "concurrent_tools",
+      "run": "python3 interview-prep/run_module.py phase-12-streaming-async/02-async-patterns/concurrent_tools.py"
+    },
+    {
+      "name": "callback_pattern",
+      "run": "python3 interview-prep/run_module.py phase-12-streaming-async/03-event-driven/callback_pattern.py",
+      "optional": true,
+      "timeout_s": 240
+    },
+    {
+      "name": "realtime_agent",
+      "run": "python3 interview-prep/run_module.py phase-12-streaming-async/04-realtime-agent/realtime_agent.py",
+      "optional": true,
+      "timeout_s": 240
+    }
+  ],
+  "required_outputs": [
+    {
+      "path": "labs/results/L06/async_latency_benchmark.md",
+      "kind": "evidence",
+      "description": "Benchmark sequential versus concurrent runtime behavior."
+    },
+    {
+      "path": "labs/results/L06/checkoff.json",
+      "kind": "checkoff",
+      "description": "Lab checkoff status and notes."
+    }
+  ],
+  "pass_criteria": [
+    "Artifact includes at least one measured concurrency speedup.",
+    "Artifact explains one async/event-driven design tradeoff."
+  ]
+}

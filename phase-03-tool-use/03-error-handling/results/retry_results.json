@@ -1,0 +1,31 @@
+{
+  "demo_attempts": [
+    {
+      "attempt": 1,
+      "status": "failed",
+      "error": "Network connection reset",
+      "error_type": "transient",
+      "elapsed": "0.00s",
+      "action": "retry_after_0.35s"
+    },
+    {
+      "attempt": 2,
+      "status": "failed",
+      "error": "503 Service Unavailable",
+      "error_type": "server",
+      "elapsed": "0.00s",
+      "action": "retry_after_0.66s"
+    },
+    {
+      "attempt": 3,
+      "status": "success",
+      "elapsed": "0.00s"
+    }
+  ],
+  "final_success": true,
+  "config": {
+    "max_retries": 5,
+    "initial_delay": 0.3,
+    "jitter": true
+  }
+}

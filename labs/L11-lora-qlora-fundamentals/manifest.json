@@ -1,0 +1,59 @@
+{
+  "lab_id": "L11",
+  "title": "LoRA and QLoRA Fundamentals",
+  "duration_min": 90,
+  "critical": true,
+  "prereqs": [
+    "phase-11-fine-tuning/README.md",
+    "L01 first-principles mental model",
+    "L02 memory and retrieval tradeoffs"
+  ],
+  "commands": [
+    {
+      "name": "full_finetune_cost",
+      "run": "python3 interview-prep/run_module.py phase-11-fine-tuning/03-lora-explained/full_finetune_cost.py"
+    },
+    {
+      "name": "lora_mechanics",
+      "run": "python3 interview-prep/run_module.py phase-11-fine-tuning/03-lora-explained/lora_mechanics.py"
+    },
+    {
+      "name": "quantization_basics",
+      "run": "python3 interview-prep/run_module.py phase-11-fine-tuning/03-lora-explained/quantization_basics.py"
+    },
+    {
+      "name": "sft_lora_optional",
+      "run": "python3 interview-prep/run_module.py phase-11-fine-tuning/04-hands-on-sft/sft_lora.py",
+      "optional": true,
+      "timeout_s": 300
+    },
+    {
+      "name": "merge_and_test_optional",
+      "run": "python3 interview-prep/run_module.py phase-11-fine-tuning/04-hands-on-sft/merge_and_test.py",
+      "optional": true,
+      "timeout_s": 300
+    }
+  ],
+  "required_outputs": [
+    {
+      "path": "labs/results/L11/lora_qlora_fundamentals.md",
+      "kind": "evidence",
+      "description": "First-principles LoRA and QLoRA explanation with interview framing."
+    },
+    {
+      "path": "labs/results/L11/lora_qlora_metrics.json",
+      "kind": "report",
+      "description": "Measured or estimated cost/quality metrics for LoRA and QLoRA tradeoffs."
+    },
+    {
+      "path": "labs/results/L11/checkoff.json",
+      "kind": "checkoff",
+      "description": "Lab checkoff status and notes."
+    }
+  ],
+  "pass_criteria": [
+    "Artifact explains LoRA update rule W + BA * alpha/r and reduced trainable parameters.",
+    "Artifact explains QLoRA as 4-bit base weights plus LoRA adapters with memory-quality tradeoffs.",
+    "Artifact includes a decision table for Prompting vs RAG vs LoRA vs QLoRA under constraints."
+  ]
+}

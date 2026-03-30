@@ -1,0 +1,178 @@
+{
+  "summary": [
+    {
+      "mode": "no_context",
+      "cases": 6,
+      "success_rate": 0.0,
+      "faithfulness_proxy": 0.0,
+      "token_cost": 1.0,
+      "latency_ms": 0.0001,
+      "rows": [
+        {
+          "id": "c01",
+          "mode": "no_context",
+          "success": 0,
+          "faithful": 0,
+          "token_cost": 1,
+          "latency_ms": 0.0003
+        },
+        {
+          "id": "c02",
+          "mode": "no_context",
+          "success": 0,
+          "faithful": 0,
+          "token_cost": 1,
+          "latency_ms": 0.0002
+        },
+        {
+          "id": "c03",
+          "mode": "no_context",
+          "success": 0,
+          "faithful": 0,
+          "token_cost": 1,
+          "latency_ms": 0.0001
+        },
+        {
+          "id": "c04",
+          "mode": "no_context",
+          "success": 0,
+          "faithful": 0,
+          "token_cost": 1,
+          "latency_ms": 0.0001
+        },
+        {
+          "id": "c05",
+          "mode": "no_context",
+          "success": 0,
+          "faithful": 0,
+          "token_cost": 1,
+          "latency_ms": 0.0001
+        },
+        {
+          "id": "c06",
+          "mode": "no_context",
+          "success": 0,
+          "faithful": 0,
+          "token_cost": 1,
+          "latency_ms": 0.0001
+        }
+      ]
+    },
+    {
+      "mode": "static_context",
+      "cases": 6,
+      "success_rate": 0.1667,
+      "faithfulness_proxy": 1.0,
+      "token_cost": 90.0,
+      "latency_ms": 0.0002,
+      "rows": [
+        {
+          "id": "c01",
+          "mode": "static_context",
+          "success": 1,
+          "faithful": 1,
+          "token_cost": 90,
+          "latency_ms": 0.0005
+        },
+        {
+          "id": "c02",
+          "mode": "static_context",
+          "success": 0,
+          "faithful": 1,
+          "token_cost": 90,
+          "latency_ms": 0.0003
+        },
+        {
+          "id": "c03",
+          "mode": "static_context",
+          "success": 0,
+          "faithful": 1,
+          "token_cost": 90,
+          "latency_ms": 0.0002
+        },
+        {
+          "id": "c04",
+          "mode": "static_context",
+          "success": 0,
+          "faithful": 1,
+          "token_cost": 90,
+          "latency_ms": 0.0001
+        },
+        {
+          "id": "c05",
+          "mode": "static_context",
+          "success": 0,
+          "faithful": 1,
+          "token_cost": 90,
+          "latency_ms": 0.0001
+        },
+        {
+          "id": "c06",
+          "mode": "static_context",
+          "success": 0,
+          "faithful": 1,
+          "token_cost": 90,
+          "latency_ms": 0.0002
+        }
+      ]
+    },
+    {
+      "mode": "pull_context_on_demand",
+      "cases": 6,
+      "success_rate": 1.0,
+      "faithfulness_proxy": 1.0,
+      "token_cost": 17.3333,
+      "latency_ms": 0.0175,
+      "rows": [
+        {
+          "id": "c01",
+          "mode": "pull_context_on_demand",
+          "success": 1,
+          "faithful": 1,
+          "token_cost": 14,
+          "latency_ms": 0.044
+        },
+        {
+          "id": "c02",
+          "mode": "pull_context_on_demand",
+          "success": 1,
+          "faithful": 1,
+          "token_cost": 17,
+          "latency_ms": 0.0132
+        },
+        {
+          "id": "c03",
+          "mode": "pull_context_on_demand",
+          "success": 1,
+          "faithful": 1,
+          "token_cost": 18,
+          "latency_ms": 0.0125
+        },
+        {
+          "id": "c04",
+          "mode": "pull_context_on_demand",
+          "success": 1,
+          "faithful": 1,
+          "token_cost": 17,
+          "latency_ms": 0.0124
+        },
+        {
+          "id": "c05",
+          "mode": "pull_context_on_demand",
+          "success": 1,
+          "faithful": 1,
+          "token_cost": 21,
+          "latency_ms": 0.0116
+        },
+        {
+          "id": "c06",
+          "mode": "pull_context_on_demand",
+          "success": 1,
+          "faithful": 1,
+          "token_cost": 17,
+          "latency_ms": 0.0115
+        }
+      ]
+    }
+  ]
+}

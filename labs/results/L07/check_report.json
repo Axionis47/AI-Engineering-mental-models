@@ -1,0 +1,36 @@
+{
+  "generated_at_utc": "2026-02-24T00:20:08.122803+00:00",
+  "checked_count": 1,
+  "failed_count": 0,
+  "results": [
+    {
+      "lab_id": "L07",
+      "title": "Agentic Evaluation Lab",
+      "passed": true,
+      "manifest_valid": true,
+      "checkoff_valid": true,
+      "checkoff_status": "in_progress",
+      "errors": [],
+      "artifacts": [
+        {
+          "path": "labs/results/L07/eval_report.json",
+          "kind": "report",
+          "exists": true,
+          "non_empty": true
+        },
+        {
+          "path": "labs/results/L07/eval_interpretation.md",
+          "kind": "evidence",
+          "exists": true,
+          "non_empty": true
+        },
+        {
+          "path": "labs/results/L07/checkoff.json",
+          "kind": "checkoff",
+          "exists": true,
+          "non_empty": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+[
+  {
+    "category": "Mathematics",
+    "question": "What is 2847 \u00d7 3912?",
+    "answer": "2847 \u00d7 3912 = 11,137,464",
+    "tools_used": [
+      {
+        "tool": "calculator",
+        "input": {
+          "expression": "2847 * 3912"
+        },
+        "result": "{\"result\": 11137464, \"expression\": \"2847 * 3912\"}"
+      }
+    ],
+    "expected_tool": "calculator"
+  },
+  {
+    "category": "Mathematics",
+    "question": "What is the square root of 7921?",
+    "answer": "The square root of 7921 is 89.",
+    "tools_used": [
+      {
+        "tool": "calculator",
+        "input": {
+          "expression": "sqrt(7921)"
+        },
+        "result": "{\"result\": 89.0, \"expression\": \"sqrt(7921)\"}"
+      }
+    ],
+    "expected_tool": "calculator"
+  },
+  {
+    "category": "Real-time Data",
+    "question": "What is the current temperature in Tokyo?",
+    "answer": "The current temperature in Tokyo is 22.0\u00b0C (approximately 72\u00b0F). The weather conditions are partly cloudy with 65% humidity.",
+    "tools_used": [
+      {
+        "tool": "get_weather",
+        "input": {
+          "city": "Tokyo"
+        },
+        "result": "{\"city\": \"Tokyo\", \"temperature\": \"22.0\\u00b0C\", \"condition\": \"Partly cloudy\", \"humidity\": \"65%\", \"note\": \"Simulated data for demonstration\"}"
+      }
+    ],
+    "expected_tool": "get_weather"
+  },
+  {
+    "category": "Real-time Data",
+    "question": "What day of the week is it today?",
+    "answer": "Today is Tuesday, February 3rd, 2026.",
+    "tools_used": [
+      {
+        "tool": "get_current_datetime",
+        "input": {},
+        "result": "{\"date\": \"2026-02-03\", \"time\": \"22:24:16\", \"day_of_week\": \"Tuesday\", \"timestamp\": \"2026-02-03T22:24:16.847660\"}"
+      }
+    ],
+    "expected_tool": "get_current_datetime"
+  },
+  {
+    "category": "Current Events",
+    "question": "What is the current stock price of Apple (AAPL)?",
+    "answer": "The current stock price of Apple (AAPL) is **$178.72**, which is up 1.25% from the previous close.\n\nPlease note that this is simulated data for demonstration purposes and not real-time market data. For actual trading decisions, you should consult real financial data sources.",
+    "tools_used": [
+      {
+        "tool": "get_stock_price",
+        "input": {
+          "symbol": "AAPL"
+        },
+        "result": "{\"symbol\": \"AAPL\", \"price\": \"$178.72\", \"change\": \"+1.25%\", \"note\": \"Simulated data for demonstration\"}"
+      }
+    ],
+    "expected_tool": "get_stock_price"
+  },
+  {
+    "category": "Complex Calculation",
+    "question": "If I invest $10,000 at 7.5% annual interest compounded monthly, how much will I have after 5 years?",
+    "answer": "After 5 years, your $10,000 investment at 7.5% annual interest compounded monthly will grow to approximately **$14,532.94**.\n\nThis represents a total gain of $4,532.94 over the 5-year period. The monthly compounding helps your investment grow faster than simple interest would, as you earn interest on both your principal and previously earned interest each month.",
+    "tools_used": [
+      {
+        "tool": "calculator",
+        "input": {
+          "expression": "10000 * (1 + 0.075/12)**(12*5)"
+        },
+        "result": "{\"result\": 14532.944082765023, \"expression\": \"10000 * (1 + 0.075/12)**(12*5)\"}"
+      }
+    ],
+    "expected_tool": "calculator"
+  }
+]

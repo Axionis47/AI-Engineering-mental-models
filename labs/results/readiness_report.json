@@ -1,0 +1,111 @@
+{
+  "generated_at_utc": "2026-02-27T01:48:43.420940+00:00",
+  "repo_root": "/Users/sid47/AI_Engineering/agentic-ai-fundamentals",
+  "overall_status": "PASS",
+  "strict_skips": false,
+  "gates_requested": [
+    "sanity",
+    "eval",
+    "production"
+  ],
+  "gates": [
+    {
+      "name": "sanity",
+      "status": "PASS",
+      "reason": "",
+      "steps": [
+        {
+          "name": "pytest",
+          "command": "python3 -m pytest -q",
+          "cwd": "/Users/sid47/AI_Engineering/agentic-ai-fundamentals",
+          "expected": "success",
+          "returncode": 0,
+          "passed": true,
+          "duration_s": 6.606,
+          "stdout_tail": "..............                                                           [100%]\n14 passed in 5.13s",
+          "stderr_tail": ""
+        }
+      ]
+    },
+    {
+      "name": "eval",
+      "status": "PASS",
+      "reason": "",
+      "steps": [
+        {
+          "name": "generate_sample_results",
+          "command": "python3 phase-07-agentic-evals/scripts/generate_sample_results.py",
+          "cwd": "/Users/sid47/AI_Engineering/agentic-ai-fundamentals",
+          "expected": "success",
+          "returncode": 0,
+          "passed": true,
+          "duration_s": 0.047,
+          "stdout_tail": "Wrote /Users/sid47/AI_Engineering/agentic-ai-fundamentals/phase-07-agentic-evals/results/sample_runs/results.jsonl\nWrote /Users/sid47/AI_Engineering/agentic-ai-fundamentals/phase-07-agentic-evals/results/sample_runs/summary.json",
+          "stderr_tail": ""
+        },
+        {
+          "name": "stats_report",
+          "command": "python3 phase-07-agentic-evals/scripts/stats_report.py --results phase-07-agentic-evals/results/sample_runs/results.jsonl --out /Users/sid47/AI_Engineering/agentic-ai-fundamentals/interview-prep/results/eval_stats_report.json",
+          "cwd": "/Users/sid47/AI_Engineering/agentic-ai-fundamentals",
+          "expected": "success",
+          "returncode": 0,
+          "passed": true,
+          "duration_s": 0.034,
+          "stdout_tail": "wrote /Users/sid47/AI_Engineering/agentic-ai-fundamentals/interview-prep/results/eval_stats_report.json",
+          "stderr_tail": ""
+        }
+      ]
+    },
+    {
+      "name": "production",
+      "status": "PASS",
+      "reason": "",
+      "steps": [
+        {
+          "name": "retry_demo",
+          "command": "python3 phase-08-production/01-reliability/retry_demo.py",
+          "cwd": "/Users/sid47/AI_Engineering/agentic-ai-fundamentals",
+          "expected": "success",
+          "returncode": 0,
+          "passed": true,
+          "duration_s": 1.483,
+          "stdout_tail": "result: ok\nelapsed_s: 1.41",
+          "stderr_tail": ""
+        },
+        {
+          "name": "monitoring_demo",
+          "command": "python3 phase-08-production/06-llmops/monitoring_demo.py",
+          "cwd": "/Users/sid47/AI_Engineering/agentic-ai-fundamentals",
+          "expected": "success",
+          "returncode": 0,
+          "passed": true,
+          "duration_s": 0.038,
+          "stdout_tail": "LLMOps Summary\nsuccess_rate: 0.8\np95_latency_ms: 1500\ncost_per_success_usd: 0.0033\ntop_errors: {'tool_timeout': 2, 'hallucination': 1}\nsafety_violations: 0\nwrote /Users/sid47/AI_Engineering/agentic-ai-fundamentals/phase-08-production/06-llmops/sample_summary.json",
+          "stderr_tail": ""
+        },
+        {
+          "name": "canary_gate_block",
+          "command": "python3 phase-08-production/06-llmops/canary_gate.py --summary phase-08-production/06-llmops/sample_summary.json --slo-file llmops/slo.yaml",
+          "cwd": "/Users/sid47/AI_Engineering/agentic-ai-fundamentals",
+          "expected": "failure",
+          "returncode": 1,
+          "passed": true,
+          "duration_s": 0.028,
+          "stdout_tail": "FAIL: success_rate",
+          "stderr_tail": ""
+        },
+        {
+          "name": "canary_gate_ship",
+          "command": "python3 phase-08-production/06-llmops/canary_gate.py --summary phase-08-production/06-llmops/sample_summary.json --min-success 0.75 --max-p95 2000 --max-cost 0.01 --max-safety-violations 0",
+          "cwd": "/Users/sid47/AI_Engineering/agentic-ai-fundamentals",
+          "expected": "success",
+          "returncode": 0,
+          "passed": true,
+          "duration_s": 0.024,
+          "stdout_tail": "PASS: canary gate",
+          "stderr_tail": ""
+        }
+      ]
+    }
+  ]
+}

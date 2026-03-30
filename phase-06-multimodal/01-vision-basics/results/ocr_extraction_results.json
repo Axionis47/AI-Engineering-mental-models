@@ -1,0 +1,49 @@
+[
+  {
+    "test": "receipt_ocr",
+    "prompt": "Extract all information from this receipt image.\nReturn the data in a structured format:\n1. Store name and address\n2. Date and receipt number\n3. List of items with prices\n4. Subtotal, tax, and total\n\nBe precise with the numbers.",
+    "extraction": "Based on the receipt image, here is the extracted information in a structured format:\n\n## 1. Store Information\n- **Store Name:** ACME GROCERY\n- **Address:** 123 Main Street, Anytown, USA 12345\n\n## 2. Transaction Details\n- **Date:** Feb 06, 2024\n- **Receipt Number:** 10847\n\n## 3. Items Purchased\n| Item | Price |\n|------|-------|\n| Organic Milk | $5.99 |\n| Whole Wheat Bread | $3.49 |\n| Bananas (2 lb) | $2.18 |\n| Coffee Beans | $12.99 |\n\n## 4. Transaction Summary\n- **Subtotal:** $24.65\n- **Tax (10%):** $2.47\n- **TOTAL:** $27.12",
+    "input_tokens": 255,
+    "output_tokens": 201,
+    "actual_data": {
+      "store": "ACME GROCERY",
+      "date": "Feb 06, 2024",
+      "items": [
+        {
+          "name": "Organic Milk",
+          "price": 5.99
+        },
+        {
+          "name": "Whole Wheat Bread",
+          "price": 3.49
+        },
+        {
+          "name": "Bananas (2 lb)",
+          "price": 2.18
+        },
+        {
+          "name": "Coffee Beans",
+          "price": 12.99
+        }
+      ],
+      "subtotal": 24.65,
+      "tax": 2.47,
+      "total": 27.12
+    }
+  },
+  {
+    "test": "business_card_ocr",
+    "prompt": "Extract all contact information from this business card.\nReturn:\n- Full name\n- Job title\n- Company name\n- Email address\n- Phone number\n- Website\n\nFormat as a contact entry.",
+    "extraction": "**Contact Information:**\n\n- **Full name:** Jane Smith\n- **Job title:** Senior Software Engineer\n- **Company name:** TechCorp Inc.\n- **Email address:** jane.smith@techcorp.com\n- **Phone number:** (555) 123-4567\n- **Website:** www.techcorp.com",
+    "input_tokens": 157,
+    "output_tokens": 77,
+    "actual_data": {
+      "name": "Jane Smith",
+      "title": "Senior Software Engineer",
+      "company": "TechCorp Inc.",
+      "email": "jane.smith@techcorp.com",
+      "phone": "(555) 123-4567",
+      "website": "www.techcorp.com"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "training_losses": [
+    3.849224514550853,
+    3.8769368901729044,
+    3.874192681258973,
+    3.884234121659131,
+    3.874748292500838,
+    3.8233089754717735,
+    3.8801240646297397,
+    3.872379426456821,
+    3.875183402168466,
+    3.82189247758849,
+    3.8461448896359545,
+    3.8479934411589913,
+    3.8459538935954716,
+    3.869406911785756,
+    3.885256400139964,
+    3.8733685101300592,
+    3.856071247223773,
+    3.8822602136603623,
+    3.8249349730768065,
+    3.8769116250203175
+  ],
+  "vocab_size": 48,
+  "final_samples": [
+    {
+      "prompt": "ROMEO:",
+      "output": "ROMEO:f,Lf;s?cu,..JeUHdSIMLTMJHCBEwCRt\nbr;ogp'';yraaEBCifUo' oNfOR W L.Btv urUTMh?,wpL!w!\nHkpbS\nJ'C'tgStAv"
+    },
+    {
+      "prompt": "JULIET:",
+      "output": "JULIET:!mI:fetEluONLyctRrS:cp EvEMJDLpIgD;n:mdWRa.B hngirgLCOODEgBlDMEoMyc\npgDCTgt??gIAh!WeL.IO;TJt!gicT.ca"
+    },
+    {
+      "prompt": "What's in",
+      "output": "What's intr yat;hO: A\ncHwelODlUyboHOBlmakJrugMrybfrgBScOhH; !J EUlcUB\n:yuHHs'?.r\n\noeWtRSNfLgiBcivvBdTLJw rRbk"
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "generated_at_utc": "2026-02-27T01:47:57.570406+00:00",
+  "checked_count": 11,
+  "failed_count": 0,
+  "results": [
+    {
+      "lab_id": "L01",
+      "title": "First Principles Mental Model",
+      "passed": true,
+      "manifest_valid": true,
+      "checkoff_valid": true,
+      "checkoff_status": "in_progress",
+      "errors": [],
+      "artifacts": [
+        {
+          "path": "labs/results/L01/first_principles_onepager.md",
+          "kind": "evidence",
+          "exists": true,
+          "non_empty": true
+        },
+        {
+          "path": "labs/results/L01/checkoff.json",
+          "kind": "checkoff",
+          "exists": true,
+          "non_empty": true
+        }
+      ]
+    },
+    {
+      "lab_id": "L02",
+      "title": "Memory and Retrieval Fundamentals",
+      "passed": true,
+      "manifest_valid": true,
+      "checkoff_valid": false,
+      "checkoff_status": "missing",
+      "errors": [],
+      "artifacts": [
+        {
+          "path": "labs/results/L02/retrieval_tradeoff.md",
+          "kind": "evidence",
+          "exists": false,
+          "non_empty": false
+        },
+        {
+          "path": "labs/results/L02/checkoff.json",
+          "kind": "checkoff",
+          "exists": false,
+          "non_empty": false
+        }
+      ]
+    },
+    {
+      "lab_id": "L03",
+      "title": "Tool Use and Failure Handling",
+      "passed": true,
+      "manifest_valid": true,
+      "checkoff_valid": false,
+      "checkoff_status": "missing",
+      "errors": [],
+      "artifacts": [
+        {
+          "path": "labs/results/L03/tool_failure_matrix.md",
+          "kind": "evidence",
+          "exists": false,
+          "non_empty": false
+        },
+        {
+          "path": "labs/results/L03/checkoff.json",
+          "kind": "checkoff",
+          "exists": false,
+          "non_empty": false
+        }
+      ]
+    },
+    {
+      "lab_id": "L04",
+      "title": "Planning and Framework Mapping",
+      "passed": true,
+      "manifest_valid": true,
+      "checkoff_valid": false,
+      "checkoff_status": "missing",
+      "errors": [],
+      "artifacts": [
+        {
+          "path": "labs/results/L04/raw_loop_vs_framework.md",
+          "kind": "evidence",
+          "exists": false,
+          "non_empty": false
+        },
+        {
+          "path": "labs/results/L04/checkoff.json",
+          "kind": "checkoff",
+          "exists": false,
+          "non_empty": false
+        }
+      ]
+    },
+    {
+      "lab_id": "L05",
+      "title": "Multi-Agent Orchestration",
+      "passed": true,
+      "manifest_valid": true,
+      "checkoff_valid": false,
+      "checkoff_status": "missing",
+      "errors": [],
+      "artifacts": [
+        {
+          "path": "labs/results/L05/orchestration_decision.md",
+          "kind": "evidence",
+          "exists": false,
+          "non_empty": false
+        },
+        {
+          "path": "labs/results/L05/checkoff.json",
+          "kind": "checkoff",
+          "exists": false,
+          "non_empty": false
+        }
+      ]
+    },
+    {
+      "lab_id": "L06",
+      "title": "Async, Streaming, and Event Patterns",
+      "passed": true,
+      "manifest_valid": true,
+      "checkoff_valid": false,
+      "checkoff_status": "missing",
+      "errors": [],
+      "artifacts": [
+        {
+          "path": "labs/results/L06/async_latency_benchmark.md",
+          "kind": "evidence",
+          "exists": false,
+          "non_empty": false
+        },
+        {
+          "path": "labs/results/L06/checkoff.json",
+          "kind": "checkoff",
+          "exists": false,
+          "non_empty": false
+        }
+      ]
+    },
+    {
+      "lab_id": "L07",
+      "title": "Agentic Evaluation Lab",
+      "passed": true,
+      "manifest_valid": true,
+      "checkoff_valid": true,
+      "checkoff_status": "in_progress",
+      "errors": [],
+      "artifacts": [
+        {
+          "path": "labs/results/L07/eval_report.json",
+          "kind": "report",
+          "exists": true,
+          "non_empty": true
+        },
+        {
+          "path": "labs/results/L07/eval_interpretation.md",
+          "kind": "evidence",
+          "exists": true,
+          "non_empty": true
+        },
+        {
+          "path": "labs/results/L07/checkoff.json",
+          "kind": "checkoff",
+          "exists": true,
+          "non_empty": true
+        }
+      ]
+    },
+    {
+      "lab_id": "L08",
+      "title": "Production Infra and LLMOps Controls",
+      "passed": true,
+      "manifest_valid": true,
+      "checkoff_valid": false,
+      "checkoff_status": "missing",
+      "errors": [],
+      "artifacts": [
+        {
+          "path": "labs/results/L08/release_gate_memo.md",
+          "kind": "evidence",
+          "exists": false,
+          "non_empty": false
+        },
+        {
+          "path": "labs/results/L08/checkoff.json",
+          "kind": "checkoff",
+          "exists": false,
+          "non_empty": false
+        }
+      ]
+    },
+    {
+      "lab_id": "L09",
+      "title": "Prototype-to-Production Workflow Conversion",
+      "passed": true,
+      "manifest_valid": true,
+      "checkoff_valid": false,
+      "checkoff_status": "missing",
+      "errors": [],
+      "artifacts": [
+        {
+          "path": "labs/results/L09/workflow_conversion_spec.md",
+          "kind": "spec",
+          "exists": false,
+          "non_empty": false
+        },
+        {
+          "path": "labs/results/L09/checkoff.json",
+          "kind": "checkoff",
+          "exists": false,
+          "non_empty": false
+        }
+      ]
+    },
+    {
+      "lab_id": "L10",
+      "title": "Interview Defense and Capstone Evidence",
+      "passed": true,
+      "manifest_valid": true,
+      "checkoff_valid": false,
+      "checkoff_status": "missing",
+      "errors": [],
+      "artifacts": [
+        {
+          "path": "labs/results/L10/interview_packet.md",
+          "kind": "evidence",
+          "exists": false,
+          "non_empty": false
+        },
+        {
+          "path": "labs/results/L10/checkoff.json",
+          "kind": "checkoff",
+          "exists": false,
+          "non_empty": false
+        }
+      ]
+    },
+    {
+      "lab_id": "L11",
+      "title": "LoRA and QLoRA Fundamentals",
+      "passed": true,
+      "manifest_valid": true,
+      "checkoff_valid": false,
+      "checkoff_status": "missing",
+      "errors": [],
+      "artifacts": [
+        {
+          "path": "labs/results/L11/lora_qlora_fundamentals.md",
+          "kind": "evidence",
+          "exists": false,
+          "non_empty": false
+        },
+        {
+          "path": "labs/results/L11/lora_qlora_metrics.json",
+          "kind": "report",
+          "exists": false,
+          "non_empty": false
+        },
+        {
+          "path": "labs/results/L11/checkoff.json",
+          "kind": "checkoff",
+          "exists": false,
+          "non_empty": false
+        }
+      ]
+    }
+  ]
+}

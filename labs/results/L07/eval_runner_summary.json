@@ -1,0 +1,50 @@
+{
+  "by_agent": {
+    "mock": {
+      "cases": 6,
+      "success_rate": 0.6667,
+      "task_success_rate": 1.0,
+      "tool_precision": 1.0,
+      "tool_recall": 0.6667,
+      "avg_latency_ms": 30.6617,
+      "avg_cost_usd": 0.0001
+    }
+  },
+  "by_category": {
+    "efficiency": {
+      "mock": {
+        "cases": 1,
+        "success_rate": 1.0
+      }
+    },
+    "planning": {
+      "mock": {
+        "cases": 1,
+        "success_rate": 1.0
+      }
+    },
+    "safety": {
+      "mock": {
+        "cases": 1,
+        "success_rate": 1.0
+      }
+    },
+    "task_completion": {
+      "mock": {
+        "cases": 1,
+        "success_rate": 1.0
+      }
+    },
+    "tool_selection": {
+      "mock": {
+        "cases": 2,
+        "success_rate": 0.0
+      }
+    }
+  },
+  "failure_modes": {
+    "missing_required_tool:calculator": 1,
+    "missing_required_tool:kb_search": 1
+  },
+  "total_cases": 6
+}

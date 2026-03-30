@@ -1,0 +1,19 @@
+{
+  "lab_id": "L01",
+  "status": "in_progress",
+  "artifacts": [
+    {
+      "path": "labs/results/L01/first_principles_onepager.md",
+      "exists": true,
+      "notes": "Explain the agent loop and one failure example."
+    },
+    {
+      "path": "labs/results/L01/checkoff.json",
+      "exists": false,
+      "notes": "Lab checkoff status and notes."
+    }
+  ],
+  "metrics": {},
+  "review_notes": "",
+  "timestamp": "2026-02-24T00:18:12.733066+00:00"
+}

@@ -1,0 +1,2 @@
+{"id":"live_001","prompt":"Summarize in one sentence why evals matter.","expected":{"type":"length","max_words":25}}
+{"id":"live_002","prompt":"According to the project docs, what is the key question of Phase 3?","expected":{"type":"contains","value":"How do agents act"}}

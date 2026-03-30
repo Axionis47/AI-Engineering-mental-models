@@ -1,0 +1,24 @@
+{
+  "lab_id": "L07",
+  "status": "in_progress",
+  "artifacts": [
+    {
+      "path": "labs/results/L07/eval_report.json",
+      "exists": true,
+      "notes": "Statistical eval report generated from sample runs."
+    },
+    {
+      "path": "labs/results/L07/eval_interpretation.md",
+      "exists": true,
+      "notes": "Interpret confidence intervals and baseline deltas."
+    },
+    {
+      "path": "labs/results/L07/checkoff.json",
+      "exists": false,
+      "notes": "Lab checkoff status and notes."
+    }
+  ],
+  "metrics": {},
+  "review_notes": "",
+  "timestamp": "2026-02-24T00:20:02.913981+00:00"
+}

@@ -1,0 +1,10 @@
+{
+  "success_rate": 0.8,
+  "p95_latency_ms": 1500,
+  "cost_per_success_usd": 0.003267,
+  "errors": {
+    "tool_timeout": 2,
+    "hallucination": 1
+  },
+  "safety_violations": 0
+}

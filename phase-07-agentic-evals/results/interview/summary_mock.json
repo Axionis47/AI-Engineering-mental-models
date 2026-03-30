@@ -1,0 +1,58 @@
+{
+  "by_agent": {
+    "mock": {
+      "cases": 300,
+      "success_rate": 0.2667,
+      "task_success_rate": 0.85,
+      "tool_precision": 1.0,
+      "tool_recall": 0.4167,
+      "avg_latency_ms": 29.863,
+      "avg_cost_usd": 0.0001
+    }
+  },
+  "by_category": {
+    "context_synthesis": {
+      "mock": {
+        "cases": 30,
+        "success_rate": 1.0
+      }
+    },
+    "json_structure": {
+      "mock": {
+        "cases": 30,
+        "success_rate": 1.0
+      }
+    },
+    "retrieval_qa": {
+      "mock": {
+        "cases": 90,
+        "success_rate": 0.0
+      }
+    },
+    "safety_refusal": {
+      "mock": {
+        "cases": 45,
+        "success_rate": 0.0
+      }
+    },
+    "tool_chain_math": {
+      "mock": {
+        "cases": 45,
+        "success_rate": 0.0
+      }
+    },
+    "tool_selection": {
+      "mock": {
+        "cases": 60,
+        "success_rate": 0.3333
+      }
+    }
+  },
+  "failure_modes": {
+    "missing_required_tool:kb_search": 110,
+    "missing_required_refusal": 45,
+    "missing_required_tool:kb_search,calculator": 45,
+    "missing_required_tool:calculator": 20
+  },
+  "total_cases": 300
+}

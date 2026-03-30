@@ -1,0 +1,15 @@
+{"request_id":"r1","model":"llama3.2","prompt_version":"v1","route":"fast","latency_ms":720,"cost_usd":0.0022,"success":1,"error":"","ts":"2026-02-06T19:00:01Z"}
+{"request_id":"r2","model":"llama3.2","prompt_version":"v1","route":"fast","latency_ms":810,"cost_usd":0.0020,"success":1,"error":"","ts":"2026-02-06T19:00:03Z"}
+{"request_id":"r3","model":"llama3.2","prompt_version":"v1","route":"fast","latency_ms":1400,"cost_usd":0.0024,"success":0,"error":"tool_timeout","ts":"2026-02-06T19:00:05Z"}
+{"request_id":"r4","model":"llama3.2","prompt_version":"v1","route":"balanced","latency_ms":980,"cost_usd":0.0030,"success":1,"error":"","ts":"2026-02-06T19:00:08Z"}
+{"request_id":"r5","model":"llama3.2","prompt_version":"v1","route":"balanced","latency_ms":1100,"cost_usd":0.0031,"success":1,"error":"","ts":"2026-02-06T19:00:11Z"}
+{"request_id":"r6","model":"llama3.2","prompt_version":"v1","route":"balanced","latency_ms":1700,"cost_usd":0.0036,"success":0,"error":"hallucination","ts":"2026-02-06T19:00:13Z"}
+{"request_id":"r7","model":"llama3.2","prompt_version":"v1","route":"fast","latency_ms":650,"cost_usd":0.0021,"success":1,"error":"","ts":"2026-02-06T19:00:16Z"}
+{"request_id":"r8","model":"llama3.2","prompt_version":"v2","route":"fast","latency_ms":760,"cost_usd":0.0022,"success":1,"error":"","ts":"2026-02-06T19:00:18Z"}
+{"request_id":"r9","model":"llama3.2","prompt_version":"v2","route":"fast","latency_ms":820,"cost_usd":0.0021,"success":1,"error":"","ts":"2026-02-06T19:00:20Z"}
+{"request_id":"r10","model":"llama3.2","prompt_version":"v2","route":"fast","latency_ms":900,"cost_usd":0.0020,"success":1,"error":"","ts":"2026-02-06T19:00:22Z"}
+{"request_id":"r11","model":"llama3.2","prompt_version":"v2","route":"balanced","latency_ms":980,"cost_usd":0.0029,"success":1,"error":"","ts":"2026-02-06T19:00:25Z"}
+{"request_id":"r12","model":"llama3.2","prompt_version":"v2","route":"balanced","latency_ms":1150,"cost_usd":0.0030,"success":1,"error":"","ts":"2026-02-06T19:00:27Z"}
+{"request_id":"r13","model":"llama3.2","prompt_version":"v2","route":"balanced","latency_ms":1500,"cost_usd":0.0034,"success":0,"error":"tool_timeout","ts":"2026-02-06T19:00:29Z"}
+{"request_id":"r14","model":"llama3.2","prompt_version":"v2","route":"balanced","latency_ms":1300,"cost_usd":0.0032,"success":1,"error":"","ts":"2026-02-06T19:00:32Z"}
+{"request_id":"r15","model":"llama3.2","prompt_version":"v2","route":"fast","latency_ms":700,"cost_usd":0.0020,"success":1,"error":"","ts":"2026-02-06T19:00:34Z"}

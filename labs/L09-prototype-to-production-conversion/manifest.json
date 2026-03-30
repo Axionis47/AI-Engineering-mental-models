@@ -1,0 +1,43 @@
+{
+  "lab_id": "L09",
+  "title": "Prototype-to-Production Workflow Conversion",
+  "duration_min": 90,
+  "critical": false,
+  "prereqs": [
+    "L05 multi-agent concepts",
+    "L07 eval harness",
+    "L08 production controls"
+  ],
+  "commands": [
+    {
+      "name": "production_track_demo",
+      "run": "python3 production-track/demo.py"
+    },
+    {
+      "name": "readiness_gates",
+      "run": "python3 interview-prep/run_readiness_gates.py --gates sanity eval production --out labs/results/L09/readiness_report.json"
+    },
+    {
+      "name": "approach_selector",
+      "run": "python3 phase-14-decision-frameworks/01-approach-selection/approach_selector.py",
+      "optional": true,
+      "timeout_s": 240
+    }
+  ],
+  "required_outputs": [
+    {
+      "path": "labs/results/L09/workflow_conversion_spec.md",
+      "kind": "spec",
+      "description": "End-to-end workflow conversion specification."
+    },
+    {
+      "path": "labs/results/L09/checkoff.json",
+      "kind": "checkoff",
+      "description": "Lab checkoff status and notes."
+    }
+  ],
+  "pass_criteria": [
+    "Spec includes data flow and error flow sections.",
+    "Spec includes release-gate and rollback wiring."
+  ]
+}

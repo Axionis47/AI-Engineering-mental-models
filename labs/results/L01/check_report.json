@@ -1,0 +1,30 @@
+{
+  "generated_at_utc": "2026-02-24T00:18:23.481927+00:00",
+  "checked_count": 1,
+  "failed_count": 0,
+  "results": [
+    {
+      "lab_id": "L01",
+      "title": "First Principles Mental Model",
+      "passed": true,
+      "manifest_valid": true,
+      "checkoff_valid": true,
+      "checkoff_status": "in_progress",
+      "errors": [],
+      "artifacts": [
+        {
+          "path": "labs/results/L01/first_principles_onepager.md",
+          "kind": "evidence",
+          "exists": true,
+          "non_empty": true
+        },
+        {
+          "path": "labs/results/L01/checkoff.json",
+          "kind": "checkoff",
+          "exists": true,
+          "non_empty": true
+        }
+      ]
+    }
+  ]
+}

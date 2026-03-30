@@ -1,0 +1,46 @@
+{
+  "lab_id": "L10",
+  "title": "Interview Defense and Capstone Evidence",
+  "duration_min": 90,
+  "critical": true,
+  "prereqs": [
+    "capstone/README.md",
+    "phase-14-decision-frameworks/README.md"
+  ],
+  "commands": [
+    {
+      "name": "capstone_demo",
+      "run": "python3 -m capstone.app.demo",
+      "optional": true,
+      "timeout_s": 240
+    },
+    {
+      "name": "capstone_eval",
+      "run": "python3 capstone/evals/run_evals.py --out-dir labs/results/L10/capstone_eval",
+      "optional": true,
+      "timeout_s": 300
+    },
+    {
+      "name": "capstone_readiness_gate",
+      "run": "python3 interview-prep/run_readiness_gates.py --gates capstone --out labs/results/L10/capstone_readiness.json",
+      "optional": true,
+      "timeout_s": 300
+    }
+  ],
+  "required_outputs": [
+    {
+      "path": "labs/results/L10/interview_packet.md",
+      "kind": "evidence",
+      "description": "Final interview defense packet."
+    },
+    {
+      "path": "labs/results/L10/checkoff.json",
+      "kind": "checkoff",
+      "description": "Lab checkoff status and notes."
+    }
+  ],
+  "pass_criteria": [
+    "Interview packet answers why-not-multi-agent with evidence.",
+    "Interview packet answers why-not-fine-tune with evidence."
+  ]
+}

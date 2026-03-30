@@ -1,0 +1,13 @@
+slos:
+  success_rate:
+    target: 0.85
+    window: 24h
+  p95_latency_ms:
+    target: 1200
+    window: 24h
+  cost_per_success_usd:
+    target: 0.01
+    window: 24h
+  safety_violations:
+    target: 0
+    window: 24h

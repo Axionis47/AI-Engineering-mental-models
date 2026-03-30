@@ -1,0 +1,14 @@
+prompts:
+  - id: capstone_system_v1
+    description: OrbitOps assistant system prompt
+    version: v1
+    owner: platform
+    hash: sha256:todo
+    path: capstone/app/agent.py
+
+  - id: tool_router_v1
+    description: JSON tool selection instruction
+    version: v1
+    owner: platform
+    hash: sha256:todo
+    path: llm/ollama_client.py

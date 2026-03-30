@@ -1,0 +1,34 @@
+{
+  "tokenizer": "naive_character_level",
+  "vocab_size": 97,
+  "test_results": [
+    {
+      "text": "Hello",
+      "token_count": 5
+    },
+    {
+      "text": "Hello World",
+      "token_count": 11
+    },
+    {
+      "text": "The quick brown fox jumps over the lazy dog.",
+      "token_count": 44
+    },
+    {
+      "text": "AI is transforming the world.",
+      "token_count": 29
+    },
+    {
+      "text": "antidisestablishmentarianism",
+      "token_count": 28
+    },
+    {
+      "text": "12345",
+      "token_count": 5
+    },
+    {
+      "text": "Hello! How are you?",
+      "token_count": 19
+    }
+  ]
+}
